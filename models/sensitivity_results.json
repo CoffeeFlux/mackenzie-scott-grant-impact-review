@@ -1,0 +1,720 @@
+{
+  "draws_per_org_per_scenario": 100000,
+  "base_seed": 202607140,
+  "scenarios": {
+    "base": {
+      "description": "Base assumptions",
+      "seed": 202607140,
+      "organizations": {
+        "critical_resistance": {
+          "org": "Critical Resistance",
+          "mean_m": -1.2638421299073244,
+          "median_m": -0.786755999362235,
+          "p10_m": -3.463785614884103,
+          "p90_m": 0.2633206051234034,
+          "probability_net_harm": 0.81915
+        },
+        "m4bl": {
+          "org": "Movement for Black Lives",
+          "mean_m": -1.7067405765553094,
+          "median_m": -1.1504908618709808,
+          "p10_m": -3.9334225829176646,
+          "p90_m": -0.18466658551905135,
+          "probability_net_harm": 0.96186
+        },
+        "cje_nbfn": {
+          "org": "Community Justice Exchange / National Bail Fund Network",
+          "mean_m": -0.5194425589545619,
+          "median_m": -0.22349460446671535,
+          "p10_m": -2.287839653141472,
+          "p90_m": 0.881725897677341,
+          "probability_net_harm": 0.60577
+        },
+        "right_to_the_city": {
+          "org": "Right to the City Alliance",
+          "mean_m": -2.4849249567324123,
+          "median_m": -1.3347837273583825,
+          "p10_m": -6.749753459003493,
+          "p90_m": 0.23083851992803678,
+          "probability_net_harm": 0.84241
+        },
+        "ctpf": {
+          "org": "Communities Transforming Policing Fund",
+          "mean_m": -2.3805930736785945,
+          "median_m": -1.45422084616116,
+          "p10_m": -5.80107177235008,
+          "p90_m": -0.2080177895613082,
+          "probability_net_harm": 0.97751
+        },
+        "spark_justice": {
+          "org": "Spark Justice Fund",
+          "mean_m": -0.7109528084678877,
+          "median_m": -0.26075300420894987,
+          "p10_m": -3.2762013385094995,
+          "p90_m": 1.2685314100052782,
+          "probability_net_harm": 0.59685
+        },
+        "center_policing_equity": {
+          "org": "Center for Policing Equity",
+          "mean_m": -0.052574216614444065,
+          "median_m": -0.04007848532785856,
+          "p10_m": -0.17774130439057684,
+          "p90_m": 0.05257725050019834,
+          "probability_net_harm": 0.72458
+        },
+        "cjsf": {
+          "org": "Communities for Just Schools Fund",
+          "mean_m": -0.06345628038867587,
+          "median_m": -0.02704730453818822,
+          "p10_m": -0.27303839725193096,
+          "p90_m": 0.09811346649006733,
+          "probability_net_harm": 0.63426
+        },
+        "fair_and_just_prosecution": {
+          "org": "Fair and Just Prosecution",
+          "mean_m": -0.5034841033814164,
+          "median_m": -0.19473890333450677,
+          "p10_m": -1.6667181437505243,
+          "p90_m": 0.24407897576590443,
+          "probability_net_harm": 0.68446
+        },
+        "nhlp": {
+          "org": "National Housing Law Project",
+          "mean_m": 0.25481881747889745,
+          "median_m": 0.19637088705665773,
+          "p10_m": -0.18248896972605197,
+          "p90_m": 0.784853364758707,
+          "probability_net_harm": 0.22632
+        },
+        "initiate_justice": {
+          "org": "Initiate Justice",
+          "mean_m": 0.0423704843844985,
+          "median_m": 0.055266525737134545,
+          "p10_m": -0.27668209531772286,
+          "p90_m": 0.3579525201384797,
+          "probability_net_harm": 0.35877
+        },
+        "campaign_southern_equality": {
+          "org": "Campaign for Southern Equality",
+          "mean_m": -0.7912003961477677,
+          "median_m": -0.4342840096803374,
+          "p10_m": -6.946891690704407,
+          "p90_m": 4.841719550300749,
+          "probability_net_harm": 0.55306
+        }
+      }
+    },
+    "police_loss_half": {
+      "description": "Halve the magnitude of crime_response_loss for CR, M4BL, and CTPF",
+      "seed": 202607140,
+      "organizations": {
+        "critical_resistance": {
+          "org": "Critical Resistance",
+          "mean_m": -0.9246675811954354,
+          "median_m": -0.45447162112068845,
+          "p10_m": -2.935822556086056,
+          "p90_m": 0.45820384578998935,
+          "probability_net_harm": 0.72779
+        },
+        "m4bl": {
+          "org": "Movement for Black Lives",
+          "mean_m": -0.7587977696427521,
+          "median_m": -0.5059550922405949,
+          "p10_m": -1.9428536202302282,
+          "p90_m": 0.06623487821822334,
+          "probability_net_harm": 0.86577
+        },
+        "cje_nbfn": {
+          "org": "Community Justice Exchange / National Bail Fund Network",
+          "mean_m": -0.5194425589545619,
+          "median_m": -0.22349460446671535,
+          "p10_m": -2.287839653141472,
+          "p90_m": 0.881725897677341,
+          "probability_net_harm": 0.60577
+        },
+        "right_to_the_city": {
+          "org": "Right to the City Alliance",
+          "mean_m": -2.4849249567324123,
+          "median_m": -1.3347837273583825,
+          "p10_m": -6.749753459003493,
+          "p90_m": 0.23083851992803678,
+          "probability_net_harm": 0.84241
+        },
+        "ctpf": {
+          "org": "Communities Transforming Policing Fund",
+          "mean_m": -0.853131691927497,
+          "median_m": -0.45481943622171794,
+          "p10_m": -2.395381757657777,
+          "p90_m": 0.08928716897354257,
+          "probability_net_harm": 0.84497
+        },
+        "spark_justice": {
+          "org": "Spark Justice Fund",
+          "mean_m": -0.7109528084678877,
+          "median_m": -0.26075300420894987,
+          "p10_m": -3.2762013385094995,
+          "p90_m": 1.2685314100052782,
+          "probability_net_harm": 0.59685
+        },
+        "center_policing_equity": {
+          "org": "Center for Policing Equity",
+          "mean_m": -0.052574216614444065,
+          "median_m": -0.04007848532785856,
+          "p10_m": -0.17774130439057684,
+          "p90_m": 0.05257725050019834,
+          "probability_net_harm": 0.72458
+        },
+        "cjsf": {
+          "org": "Communities for Just Schools Fund",
+          "mean_m": -0.06345628038867587,
+          "median_m": -0.02704730453818822,
+          "p10_m": -0.27303839725193096,
+          "p90_m": 0.09811346649006733,
+          "probability_net_harm": 0.63426
+        },
+        "fair_and_just_prosecution": {
+          "org": "Fair and Just Prosecution",
+          "mean_m": -0.5034841033814164,
+          "median_m": -0.19473890333450677,
+          "p10_m": -1.6667181437505243,
+          "p90_m": 0.24407897576590443,
+          "probability_net_harm": 0.68446
+        },
+        "nhlp": {
+          "org": "National Housing Law Project",
+          "mean_m": 0.25481881747889745,
+          "median_m": 0.19637088705665773,
+          "p10_m": -0.18248896972605197,
+          "p90_m": 0.784853364758707,
+          "probability_net_harm": 0.22632
+        },
+        "initiate_justice": {
+          "org": "Initiate Justice",
+          "mean_m": 0.0423704843844985,
+          "median_m": 0.055266525737134545,
+          "p10_m": -0.27668209531772286,
+          "p90_m": 0.3579525201384797,
+          "probability_net_harm": 0.35877
+        },
+        "campaign_southern_equality": {
+          "org": "Campaign for Southern Equality",
+          "mean_m": -0.7912003961477677,
+          "median_m": -0.4342840096803374,
+          "p10_m": -6.946891690704407,
+          "p90_m": 4.841719550300749,
+          "probability_net_harm": 0.55306
+        }
+      }
+    },
+    "police_loss_double": {
+      "description": "Double the magnitude of crime_response_loss for CR, M4BL, and CTPF",
+      "seed": 202607140,
+      "organizations": {
+        "critical_resistance": {
+          "org": "Critical Resistance",
+          "mean_m": -1.9421912273311022,
+          "median_m": -1.3727906212361365,
+          "p10_m": -4.741591463797293,
+          "p90_m": 0.025581631086380268,
+          "probability_net_harm": 0.89442
+        },
+        "m4bl": {
+          "org": "Movement for Black Lives",
+          "mean_m": -3.602626190380424,
+          "median_m": -2.3895853970498733,
+          "p10_m": -8.204653552556941,
+          "p90_m": -0.5225411539531393,
+          "probability_net_harm": 0.99002
+        },
+        "cje_nbfn": {
+          "org": "Community Justice Exchange / National Bail Fund Network",
+          "mean_m": -0.5194425589545619,
+          "median_m": -0.22349460446671535,
+          "p10_m": -2.287839653141472,
+          "p90_m": 0.881725897677341,
+          "probability_net_harm": 0.60577
+        },
+        "right_to_the_city": {
+          "org": "Right to the City Alliance",
+          "mean_m": -2.4849249567324123,
+          "median_m": -1.3347837273583825,
+          "p10_m": -6.749753459003493,
+          "p90_m": 0.23083851992803678,
+          "probability_net_harm": 0.84241
+        },
+        "ctpf": {
+          "org": "Communities Transforming Policing Fund",
+          "mean_m": -5.43551583718079,
+          "median_m": -3.5056238749254582,
+          "p10_m": -12.753846868117762,
+          "p90_m": -0.675893982045691,
+          "probability_net_harm": 0.99894
+        },
+        "spark_justice": {
+          "org": "Spark Justice Fund",
+          "mean_m": -0.7109528084678877,
+          "median_m": -0.26075300420894987,
+          "p10_m": -3.2762013385094995,
+          "p90_m": 1.2685314100052782,
+          "probability_net_harm": 0.59685
+        },
+        "center_policing_equity": {
+          "org": "Center for Policing Equity",
+          "mean_m": -0.052574216614444065,
+          "median_m": -0.04007848532785856,
+          "p10_m": -0.17774130439057684,
+          "p90_m": 0.05257725050019834,
+          "probability_net_harm": 0.72458
+        },
+        "cjsf": {
+          "org": "Communities for Just Schools Fund",
+          "mean_m": -0.06345628038867587,
+          "median_m": -0.02704730453818822,
+          "p10_m": -0.27303839725193096,
+          "p90_m": 0.09811346649006733,
+          "probability_net_harm": 0.63426
+        },
+        "fair_and_just_prosecution": {
+          "org": "Fair and Just Prosecution",
+          "mean_m": -0.5034841033814164,
+          "median_m": -0.19473890333450677,
+          "p10_m": -1.6667181437505243,
+          "p90_m": 0.24407897576590443,
+          "probability_net_harm": 0.68446
+        },
+        "nhlp": {
+          "org": "National Housing Law Project",
+          "mean_m": 0.25481881747889745,
+          "median_m": 0.19637088705665773,
+          "p10_m": -0.18248896972605197,
+          "p90_m": 0.784853364758707,
+          "probability_net_harm": 0.22632
+        },
+        "initiate_justice": {
+          "org": "Initiate Justice",
+          "mean_m": 0.0423704843844985,
+          "median_m": 0.055266525737134545,
+          "p10_m": -0.27668209531772286,
+          "p90_m": 0.3579525201384797,
+          "probability_net_harm": 0.35877
+        },
+        "campaign_southern_equality": {
+          "org": "Campaign for Southern Equality",
+          "mean_m": -0.7912003961477677,
+          "median_m": -0.4342840096803374,
+          "p10_m": -6.946891690704407,
+          "p90_m": 4.841719550300749,
+          "probability_net_harm": 0.55306
+        }
+      }
+    },
+    "advocacy_scale_half": {
+      "description": "Halve implemented outcome scale for uses tagged advocacy, policy, network, regranted, department/redesign, knowledge, or intermediate",
+      "seed": 202607140,
+      "organizations": {
+        "critical_resistance": {
+          "org": "Critical Resistance",
+          "mean_m": -0.5749033242903299,
+          "median_m": -0.34016279980710046,
+          "p10_m": -1.6778094838606952,
+          "p90_m": 0.20961589594145408,
+          "probability_net_harm": 0.77127
+        },
+        "m4bl": {
+          "org": "Movement for Black Lives",
+          "mean_m": -0.8533702882776547,
+          "median_m": -0.5752454309354904,
+          "p10_m": -1.9667112914588323,
+          "p90_m": -0.09233329275952568,
+          "probability_net_harm": 0.96186
+        },
+        "cje_nbfn": {
+          "org": "Community Justice Exchange / National Bail Fund Network",
+          "mean_m": -0.23875854536297403,
+          "median_m": -0.11122246203467775,
+          "p10_m": -1.295773063383337,
+          "p90_m": 0.6598461582400146,
+          "probability_net_harm": 0.57791
+        },
+        "right_to_the_city": {
+          "org": "Right to the City Alliance",
+          "mean_m": -1.2424624783662062,
+          "median_m": -0.6673918636791912,
+          "p10_m": -3.3748767295017466,
+          "p90_m": 0.11541925996401839,
+          "probability_net_harm": 0.84241
+        },
+        "ctpf": {
+          "org": "Communities Transforming Policing Fund",
+          "mean_m": -1.1902965368392973,
+          "median_m": -0.72711042308058,
+          "p10_m": -2.90053588617504,
+          "p90_m": -0.1040088947806541,
+          "probability_net_harm": 0.97751
+        },
+        "spark_justice": {
+          "org": "Spark Justice Fund",
+          "mean_m": -0.35547640423394383,
+          "median_m": -0.13037650210447493,
+          "p10_m": -1.6381006692547497,
+          "p90_m": 0.6342657050026391,
+          "probability_net_harm": 0.59685
+        },
+        "center_policing_equity": {
+          "org": "Center for Policing Equity",
+          "mean_m": -0.026287108307222033,
+          "median_m": -0.02003924266392928,
+          "p10_m": -0.08887065219528842,
+          "p90_m": 0.02628862525009917,
+          "probability_net_harm": 0.72458
+        },
+        "cjsf": {
+          "org": "Communities for Just Schools Fund",
+          "mean_m": -0.031728140194337937,
+          "median_m": -0.01352365226909411,
+          "p10_m": -0.13651919862596548,
+          "p90_m": 0.049056733245033665,
+          "probability_net_harm": 0.63426
+        },
+        "fair_and_just_prosecution": {
+          "org": "Fair and Just Prosecution",
+          "mean_m": -0.2517420516907082,
+          "median_m": -0.09736945166725339,
+          "p10_m": -0.8333590718752621,
+          "p90_m": 0.12203948788295221,
+          "probability_net_harm": 0.68446
+        },
+        "nhlp": {
+          "org": "National Housing Law Project",
+          "mean_m": 0.12740940873944873,
+          "median_m": 0.09818544352832886,
+          "p10_m": -0.09124448486302598,
+          "p90_m": 0.3924266823793535,
+          "probability_net_harm": 0.22632
+        },
+        "initiate_justice": {
+          "org": "Initiate Justice",
+          "mean_m": 0.02118524219224925,
+          "median_m": 0.027633262868567272,
+          "p10_m": -0.13834104765886143,
+          "p90_m": 0.17897626006923986,
+          "probability_net_harm": 0.35877
+        },
+        "campaign_southern_equality": {
+          "org": "Campaign for Southern Equality",
+          "mean_m": -0.8275518698105485,
+          "median_m": -0.4706474156903664,
+          "p10_m": -6.9805223584330065,
+          "p90_m": 4.80540192809395,
+          "probability_net_harm": 0.55688
+        }
+      }
+    },
+    "deploy_unattributed_residual": {
+      "description": "Set non-attributed reserve/admin weights to zero and renormalize identified uses",
+      "seed": 202607140,
+      "organizations": {
+        "critical_resistance": {
+          "org": "Critical Resistance",
+          "mean_m": -1.5218482045333195,
+          "median_m": -0.9483226723546658,
+          "p10_m": -4.173548910215939,
+          "p90_m": 0.3187493522788687,
+          "probability_net_harm": 0.81915
+        },
+        "m4bl": {
+          "org": "Movement for Black Lives",
+          "mean_m": -2.4521091509391475,
+          "median_m": -1.660910631153155,
+          "p10_m": -5.633370104505857,
+          "p90_m": -0.2686969649082336,
+          "probability_net_harm": 0.96186
+        },
+        "cje_nbfn": {
+          "org": "Community Justice Exchange / National Bail Fund Network",
+          "mean_m": -0.6526958549434919,
+          "median_m": -0.28247907301133596,
+          "p10_m": -2.871170184051043,
+          "p90_m": 1.103598343421347,
+          "probability_net_harm": 0.60577
+        },
+        "right_to_the_city": {
+          "org": "Right to the City Alliance",
+          "mean_m": -3.017442783754578,
+          "median_m": -1.6235266255816114,
+          "p10_m": -8.21503112278132,
+          "p90_m": 0.28035614474267845,
+          "probability_net_harm": 0.84241
+        },
+        "ctpf": {
+          "org": "Communities Transforming Policing Fund",
+          "mean_m": -2.966515207236317,
+          "median_m": -1.8135443360579242,
+          "p10_m": -7.213949788130288,
+          "p90_m": -0.26034692262452586,
+          "probability_net_harm": 0.97751
+        },
+        "spark_justice": {
+          "org": "Spark Justice Fund",
+          "mean_m": -0.8611346365597281,
+          "median_m": -0.31717283220318915,
+          "p10_m": -3.9593379252621643,
+          "p90_m": 1.5386096282134507,
+          "probability_net_harm": 0.59685
+        },
+        "center_policing_equity": {
+          "org": "Center for Policing Equity",
+          "mean_m": -0.06607990604090598,
+          "median_m": -0.050579982813478024,
+          "p10_m": -0.22322800902596115,
+          "p90_m": 0.06617347123075254,
+          "probability_net_harm": 0.72458
+        },
+        "cjsf": {
+          "org": "Communities for Just Schools Fund",
+          "mean_m": -0.07588312841141662,
+          "median_m": -0.03243480391568971,
+          "p10_m": -0.3266021654613729,
+          "p90_m": 0.1174401751119542,
+          "probability_net_harm": 0.63426
+        },
+        "fair_and_just_prosecution": {
+          "org": "Fair and Just Prosecution",
+          "mean_m": -0.6314196981655478,
+          "median_m": -0.24481089779512072,
+          "p10_m": -2.0858039706768827,
+          "p90_m": 0.30653117998922136,
+          "probability_net_harm": 0.68446
+        },
+        "nhlp": {
+          "org": "National Housing Law Project",
+          "mean_m": 0.30738895866427113,
+          "median_m": 0.23698458899509262,
+          "p10_m": -0.22008281315932038,
+          "p90_m": 0.9452534712358022,
+          "probability_net_harm": 0.22632
+        },
+        "initiate_justice": {
+          "org": "Initiate Justice",
+          "mean_m": 0.07830803162381994,
+          "median_m": 0.10303785981132131,
+          "p10_m": -0.5134516437305671,
+          "p90_m": 0.661093827141449,
+          "probability_net_harm": 0.35877
+        },
+        "campaign_southern_equality": {
+          "org": "Campaign for Southern Equality",
+          "mean_m": -0.9448892139889119,
+          "median_m": -0.5208079562209829,
+          "p10_m": -8.293270154264224,
+          "p90_m": 5.77708791493412,
+          "probability_net_harm": 0.55306
+        }
+      }
+    },
+    "cse_treatment_harm_half": {
+      "description": "Halve Campaign for Southern Equality treatment-harm magnitude",
+      "seed": 202607140,
+      "organizations": {
+        "critical_resistance": {
+          "org": "Critical Resistance",
+          "mean_m": -1.2638421299073244,
+          "median_m": -0.786755999362235,
+          "p10_m": -3.463785614884103,
+          "p90_m": 0.2633206051234034,
+          "probability_net_harm": 0.81915
+        },
+        "m4bl": {
+          "org": "Movement for Black Lives",
+          "mean_m": -1.7067405765553094,
+          "median_m": -1.1504908618709808,
+          "p10_m": -3.9334225829176646,
+          "p90_m": -0.18466658551905135,
+          "probability_net_harm": 0.96186
+        },
+        "cje_nbfn": {
+          "org": "Community Justice Exchange / National Bail Fund Network",
+          "mean_m": -0.5194425589545619,
+          "median_m": -0.22349460446671535,
+          "p10_m": -2.287839653141472,
+          "p90_m": 0.881725897677341,
+          "probability_net_harm": 0.60577
+        },
+        "right_to_the_city": {
+          "org": "Right to the City Alliance",
+          "mean_m": -2.4849249567324123,
+          "median_m": -1.3347837273583825,
+          "p10_m": -6.749753459003493,
+          "p90_m": 0.23083851992803678,
+          "probability_net_harm": 0.84241
+        },
+        "ctpf": {
+          "org": "Communities Transforming Policing Fund",
+          "mean_m": -2.3805930736785945,
+          "median_m": -1.45422084616116,
+          "p10_m": -5.80107177235008,
+          "p90_m": -0.2080177895613082,
+          "probability_net_harm": 0.97751
+        },
+        "spark_justice": {
+          "org": "Spark Justice Fund",
+          "mean_m": -0.7109528084678877,
+          "median_m": -0.26075300420894987,
+          "p10_m": -3.2762013385094995,
+          "p90_m": 1.2685314100052782,
+          "probability_net_harm": 0.59685
+        },
+        "center_policing_equity": {
+          "org": "Center for Policing Equity",
+          "mean_m": -0.052574216614444065,
+          "median_m": -0.04007848532785856,
+          "p10_m": -0.17774130439057684,
+          "p90_m": 0.05257725050019834,
+          "probability_net_harm": 0.72458
+        },
+        "cjsf": {
+          "org": "Communities for Just Schools Fund",
+          "mean_m": -0.06345628038867587,
+          "median_m": -0.02704730453818822,
+          "p10_m": -0.27303839725193096,
+          "p90_m": 0.09811346649006733,
+          "probability_net_harm": 0.63426
+        },
+        "fair_and_just_prosecution": {
+          "org": "Fair and Just Prosecution",
+          "mean_m": -0.5034841033814164,
+          "median_m": -0.19473890333450677,
+          "p10_m": -1.6667181437505243,
+          "p90_m": 0.24407897576590443,
+          "probability_net_harm": 0.68446
+        },
+        "nhlp": {
+          "org": "National Housing Law Project",
+          "mean_m": 0.25481881747889745,
+          "median_m": 0.19637088705665773,
+          "p10_m": -0.18248896972605197,
+          "p90_m": 0.784853364758707,
+          "probability_net_harm": 0.22632
+        },
+        "initiate_justice": {
+          "org": "Initiate Justice",
+          "mean_m": 0.0423704843844985,
+          "median_m": 0.055266525737134545,
+          "p10_m": -0.27668209531772286,
+          "p90_m": 0.3579525201384797,
+          "probability_net_harm": 0.35877
+        },
+        "campaign_southern_equality": {
+          "org": "Campaign for Southern Equality",
+          "mean_m": 2.2703039905274864,
+          "median_m": 1.5776393322525175,
+          "p10_m": -1.6839222376511027,
+          "p90_m": 7.242820442947244,
+          "probability_net_harm": 0.25968
+        }
+      }
+    },
+    "cse_treatment_harm_double": {
+      "description": "Double Campaign for Southern Equality treatment-harm magnitude",
+      "seed": 202607140,
+      "organizations": {
+        "critical_resistance": {
+          "org": "Critical Resistance",
+          "mean_m": -1.2638421299073244,
+          "median_m": -0.786755999362235,
+          "p10_m": -3.463785614884103,
+          "p90_m": 0.2633206051234034,
+          "probability_net_harm": 0.81915
+        },
+        "m4bl": {
+          "org": "Movement for Black Lives",
+          "mean_m": -1.7067405765553094,
+          "median_m": -1.1504908618709808,
+          "p10_m": -3.9334225829176646,
+          "p90_m": -0.18466658551905135,
+          "probability_net_harm": 0.96186
+        },
+        "cje_nbfn": {
+          "org": "Community Justice Exchange / National Bail Fund Network",
+          "mean_m": -0.5194425589545619,
+          "median_m": -0.22349460446671535,
+          "p10_m": -2.287839653141472,
+          "p90_m": 0.881725897677341,
+          "probability_net_harm": 0.60577
+        },
+        "right_to_the_city": {
+          "org": "Right to the City Alliance",
+          "mean_m": -2.4849249567324123,
+          "median_m": -1.3347837273583825,
+          "p10_m": -6.749753459003493,
+          "p90_m": 0.23083851992803678,
+          "probability_net_harm": 0.84241
+        },
+        "ctpf": {
+          "org": "Communities Transforming Policing Fund",
+          "mean_m": -2.3805930736785945,
+          "median_m": -1.45422084616116,
+          "p10_m": -5.80107177235008,
+          "p90_m": -0.2080177895613082,
+          "probability_net_harm": 0.97751
+        },
+        "spark_justice": {
+          "org": "Spark Justice Fund",
+          "mean_m": -0.7109528084678877,
+          "median_m": -0.26075300420894987,
+          "p10_m": -3.2762013385094995,
+          "p90_m": 1.2685314100052782,
+          "probability_net_harm": 0.59685
+        },
+        "center_policing_equity": {
+          "org": "Center for Policing Equity",
+          "mean_m": -0.052574216614444065,
+          "median_m": -0.04007848532785856,
+          "p10_m": -0.17774130439057684,
+          "p90_m": 0.05257725050019834,
+          "probability_net_harm": 0.72458
+        },
+        "cjsf": {
+          "org": "Communities for Just Schools Fund",
+          "mean_m": -0.06345628038867587,
+          "median_m": -0.02704730453818822,
+          "p10_m": -0.27303839725193096,
+          "p90_m": 0.09811346649006733,
+          "probability_net_harm": 0.63426
+        },
+        "fair_and_just_prosecution": {
+          "org": "Fair and Just Prosecution",
+          "mean_m": -0.5034841033814164,
+          "median_m": -0.19473890333450677,
+          "p10_m": -1.6667181437505243,
+          "p90_m": 0.24407897576590443,
+          "probability_net_harm": 0.68446
+        },
+        "nhlp": {
+          "org": "National Housing Law Project",
+          "mean_m": 0.25481881747889745,
+          "median_m": 0.19637088705665773,
+          "p10_m": -0.18248896972605197,
+          "p90_m": 0.784853364758707,
+          "probability_net_harm": 0.22632
+        },
+        "initiate_justice": {
+          "org": "Initiate Justice",
+          "mean_m": 0.0423704843844985,
+          "median_m": 0.055266525737134545,
+          "p10_m": -0.27668209531772286,
+          "p90_m": 0.3579525201384797,
+          "probability_net_harm": 0.35877
+        },
+        "campaign_southern_equality": {
+          "org": "Campaign for Southern Equality",
+          "mean_m": -6.9142091694982755,
+          "median_m": -4.633612391921044,
+          "p10_m": -19.219965279026137,
+          "p90_m": 1.9607467608727134,
+          "probability_net_harm": 0.8019
+        }
+      }
+    }
+  }
+}

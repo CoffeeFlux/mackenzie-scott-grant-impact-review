@@ -1,0 +1,2593 @@
+{
+  "seed": 20260714,
+  "draws_per_org": 250000,
+  "sign_convention": "positive=benefit; negative=harm",
+  "unit": "millions of 2024 USD welfare-equivalent per marginal unrestricted $1m",
+  "estimand_horizon": "approximately five years of identifiable impact; identified multi-year consequences are present-valued",
+  "organizations": [
+    {
+      "org": "Critical Resistance",
+      "slug": "critical_resistance",
+      "gift_m": 1.0,
+      "gift_year": 2024,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "low; latest filing identifies an operating organization with no reported regrant schedule, while public materials identify campaigns but not staff time",
+      "per_marginal_1m": {
+        "mean_m": -1.257314309195316,
+        "p05_m": -4.727179982072149,
+        "p10_m": -3.420784582958254,
+        "median_m": -0.7913419135645551,
+        "p90_m": 0.2632838837633207,
+        "p95_m": 0.6277513462676971,
+        "probability_net_harm": 0.82012,
+        "probability_harm_gt_10m_per_1m": 0.004224,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "prison_abolition_campaigns": {
+          "name": "Prison-closure, sentence-reduction, and abolition campaigns",
+          "use_type": "coupled advocacy package",
+          "spend_basis": "CR is an operating advocacy organization; its campaign materials emphasize California prison closures, legislative/media strategy, and political education.",
+          "causal_basis": "One implemented incremental custody-year averted carries liberty/resource benefits and incapacitation/deterrence risk together.",
+          "source_urls": [
+            "https://criticalresistance.org/wp-content/uploads/2024/03/CR-2023-Annual-Report-Digital.pdf",
+            "https://criticalresistance.org/wp-content/uploads/2024/12/2024-Year-End-Appeal-web-2.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.38470164596595535,
+            "p10": 0.3221565885037581,
+            "median": 0.3845616051719791,
+            "p90": 0.44653961768730516
+          },
+          "impact": {
+            "mean_m": -0.8386558431502266,
+            "p05_m": -4.128946429364202,
+            "p10_m": -2.7860758181862457,
+            "median_m": -0.3471136047432123,
+            "p90_m": 0.44957945000476607,
+            "p95_m": 0.8502644345889935,
+            "probability_net_harm": 0.712624,
+            "probability_harm_gt_10m_per_1m": 0.003256,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "liberty_family": {
+              "name": "Liberty, health, family, and earnings value",
+              "mean_m": 0.6618129391350092,
+              "p05_m": 0.07028859978166468,
+              "p10_m": 0.10989230056997236,
+              "median_m": 0.4594234996611508,
+              "p90_m": 1.480846605475966,
+              "p95_m": 1.9523773878101451,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "public_safety": {
+              "name": "Lost incapacitation and deterrence",
+              "mean_m": -1.9599616697970115,
+              "p05_m": -6.459051133706138,
+              "p10_m": -4.678595414783027,
+              "median_m": -1.187099157511913,
+              "p90_m": -0.22247219233448368,
+              "p95_m": -0.13095335917153425,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.013848,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "resource_savings": {
+              "name": "Real prison-resource savings",
+              "mean_m": 0.45949288751177575,
+              "p05_m": 0.03818654287726023,
+              "p10_m": 0.0628053113137238,
+              "median_m": 0.30153330227188835,
+              "p90_m": 1.0633725644448053,
+              "p95_m": 1.4258999501178553,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "police_abolition_campaigns": {
+          "name": "Police abolition and divestment campaigns",
+          "use_type": "coupled advocacy package",
+          "spend_basis": "Abolition is explicitly defined to include eliminating policing and surveillance; local work has included Defund OPD.",
+          "causal_basis": "One effective serious-crime officer-year removed includes lost crime control, avoided enforcement harms, and only actually implemented replacement value.",
+          "source_urls": [
+            "https://criticalresistance.org/mission-vision/not-so-common-language/",
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20200792",
+            "https://www.princeton.edu/~smello/papers/cops.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.24617935489838305,
+            "p10": 0.184599219523175,
+            "median": 0.24623308837688535,
+            "p90": 0.3069039088405866
+          },
+          "impact": {
+            "mean_m": -0.5324232740113597,
+            "p05_m": -1.7977279396111392,
+            "p10_m": -1.2938164545962942,
+            "median_m": -0.31428564746348037,
+            "p90_m": -0.04709074756041517,
+            "p95_m": -0.02239091906289622,
+            "probability_net_harm": 0.984304,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "crime_response_loss": {
+              "name": "Lost deterrence, presence, response, and investigation",
+              "mean_m": -0.678084077719249,
+              "p05_m": -2.1415780118577348,
+              "p10_m": -1.5760010699005513,
+              "median_m": -0.4344538868978551,
+              "p90_m": -0.08822734200435385,
+              "p95_m": -0.054049355932451214,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "enforcement_harm_avoided": {
+              "name": "Avoided low-value enforcement and coercion",
+              "mean_m": 0.09690688272724939,
+              "p05_m": 0.005860105950969075,
+              "p10_m": 0.010130314119882413,
+              "median_m": 0.05764263233264635,
+              "p90_m": 0.23305002366260708,
+              "p95_m": 0.3250010459661845,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "replacement_services": {
+              "name": "Net value of replacements actually operational at the time of reduction",
+              "mean_m": 0.04875392098063987,
+              "p05_m": -0.09453743108359935,
+              "p10_m": -0.050976749446340064,
+              "median_m": 0.017260150028439336,
+              "p90_m": 0.1900583192829253,
+              "p95_m": 0.29312786161499527,
+              "probability_net_harm": 0.333156,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "prisoner_communications": {
+          "name": "Prisoner correspondence, newspaper, information, and solidarity",
+          "use_type": "direct information/support",
+          "spend_basis": "Public reports describe correspondence and information work, but not cash aid or service-equivalent beneficiary counts.",
+          "causal_basis": "Per-person value is kept modest and can be zero; organizing effects are not credited again.",
+          "source_urls": [
+            "https://criticalresistance.org/wp-content/uploads/2024/03/CR-2023-Annual-Report-Digital.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.19952661051063747,
+            "p10": 0.15583015504335554,
+            "median": 0.1982313014450268,
+            "p90": 0.24460479835623467
+          },
+          "impact": {
+            "mean_m": 0.11376480796627006,
+            "p05_m": 0.01588112932761256,
+            "p10_m": 0.023750837367748953,
+            "median_m": 0.08575386412738464,
+            "p90_m": 0.24224580761721484,
+            "p95_m": 0.30799829089968345,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "information_connection": {
+              "name": "Information, connection, and conditions support",
+              "mean_m": 0.11376480796627006,
+              "p05_m": 0.01588112932761256,
+              "p10_m": 0.023750837367748953,
+              "median_m": 0.08575386412738464,
+              "p90_m": 0.24224580761721484,
+              "p95_m": 0.30799829089968345,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "retention_admin": {
+          "name": "Administration, fundraising, and retained runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Latest filing shows about $3.5m net assets against roughly $1.43m annual expense, so marginal funding may extend runway.",
+          "causal_basis": "No independent value; eventual program effects are represented in the other uses.",
+          "source_urls": [
+            "https://projects.propublica.org/nonprofits/organizations/204412916"
+          ],
+          "marginal_share": {
+            "mean": 0.16959238862502415,
+            "p10": 0.1195223399820912,
+            "median": 0.16669789795696832,
+            "p90": 0.22363699855663222
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": -1.257314309195316,
+        "p05_m": -4.727179982072149,
+        "p10_m": -3.420784582958254,
+        "median_m": -0.7913419135645551,
+        "p90_m": 0.2632838837633207,
+        "p95_m": 0.6277513462676971,
+        "probability_net_harm": 0.82012,
+        "probability_gift_harm_gt_10m": 0.004224,
+        "probability_gift_benefit_gt_10m": 0.0,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    },
+    {
+      "org": "Movement for Black Lives",
+      "slug": "m4bl",
+      "gift_m": null,
+      "gift_year": 2020,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "very low; 2024 is dominated by a fiscal-sponsor transition and retained assets, while consolidated project-level historical spending is unavailable",
+      "per_marginal_1m": {
+        "mean_m": -1.6995893522814511,
+        "p05_m": -5.294002503629573,
+        "p10_m": -3.9246234810937595,
+        "median_m": -1.1460916436565254,
+        "p90_m": -0.183687969816636,
+        "p95_m": -0.047704078719074235,
+        "probability_net_harm": 0.96226,
+        "probability_harm_gt_10m_per_1m": 0.005248,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "police_divest_invest": {
+          "name": "Police divestment and proposed public-budget reinvestment",
+          "use_type": "single coupled policy package",
+          "spend_basis": "M4BL describes investment as government reallocation, not direct donor-funded delivery; organizing, narrative, and member support advance that policy package.",
+          "causal_basis": "Police loss and replacement value occur on the same policy-success draw; replacements receive value only if funded, additional, effective, and timely.",
+          "source_urls": [
+            "https://m4bl.org/policy-platforms/invest-divest/",
+            "https://m4bl.org/policy-platforms/defund-the-police/",
+            "https://www.aeaweb.org/articles?id=10.1257/aeri.20200792"
+          ],
+          "marginal_share": {
+            "mean": 0.4117863264331673,
+            "p10": 0.3340632693200103,
+            "median": 0.4119079536048334,
+            "p90": 0.4885449807096704
+          },
+          "impact": {
+            "mean_m": -1.4851710637968316,
+            "p05_m": -4.990744109276952,
+            "p10_m": -3.605616252530018,
+            "median_m": -0.88691747258493,
+            "p90_m": -0.1358821289357309,
+            "p95_m": -0.06523010981689044,
+            "probability_net_harm": 0.984236,
+            "probability_harm_gt_10m_per_1m": 0.004568,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "crime_response_loss": {
+              "name": "Lost effective serious-crime police capacity",
+              "mean_m": -1.8910636414494306,
+              "p05_m": -5.918031962548318,
+              "p10_m": -4.390214581615229,
+              "median_m": -1.2277543732302094,
+              "p90_m": -0.25375988816868295,
+              "p95_m": -0.15669082025004416,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.008216,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "enforcement_harm_avoided": {
+              "name": "Avoided low-value enforcement and coercion",
+              "mean_m": 0.270916957357843,
+              "p05_m": 0.016770593679348758,
+              "p10_m": 0.028988140068453735,
+              "median_m": 0.16224013507847712,
+              "p90_m": 0.6510691996814614,
+              "p95_m": 0.9039120798929873,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "implemented_reinvestment": {
+              "name": "Net value of additional services actually implemented before or with the cut",
+              "mean_m": 0.13497562029475618,
+              "p05_m": -0.26465326926351546,
+              "p10_m": -0.1449839691611786,
+              "median_m": 0.04901871929110986,
+              "p90_m": 0.530617080493148,
+              "p95_m": 0.8110756239915612,
+              "probability_net_harm": 0.333736,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "decriminalization_decarceration": {
+          "name": "Decriminalization and incarceration-reduction advocacy",
+          "use_type": "coupled advocacy package",
+          "spend_basis": "This is a major platform component; member grants and movement infrastructure are treated as inputs to the agenda, not benefits themselves.",
+          "causal_basis": "Per custody/contact-year values include liberty and resource gains plus public-safety losses.",
+          "source_urls": [
+            "https://m4bl.org/policy-platforms/"
+          ],
+          "marginal_share": {
+            "mean": 0.16222588858862746,
+            "p10": 0.11235659262098226,
+            "median": 0.15894084170647707,
+            "p90": 0.2166807001911319
+          },
+          "impact": {
+            "mean_m": -0.21437056955824854,
+            "p05_m": -1.1522084093353833,
+            "p10_m": -0.7583475058908408,
+            "median_m": -0.07916844228445893,
+            "p90_m": 0.15484625891028628,
+            "p95_m": 0.28485140436846196,
+            "probability_net_harm": 0.685024,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "liberty_contact": {
+              "name": "Liberty, family, earnings, and reduced system-contact benefit",
+              "mean_m": 0.20540177220496972,
+              "p05_m": 0.0173398329833709,
+              "p10_m": 0.02804365031156187,
+              "median_m": 0.1321039587101604,
+              "p90_m": 0.4743193951571221,
+              "p95_m": 0.64472105097992,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "public_safety": {
+              "name": "Lost incapacitation, deterrence, or enforceability",
+              "mean_m": -0.5466062860496129,
+              "p05_m": -1.8626550179501673,
+              "p10_m": -1.3229755826979512,
+              "median_m": -0.3150306077254974,
+              "p90_m": -0.05498569431006848,
+              "p95_m": -0.031726682092316875,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 4e-06,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "resource_savings": {
+              "name": "Real justice-system resource savings",
+              "mean_m": 0.12683394428639458,
+              "p05_m": 0.009065140559412764,
+              "p10_m": 0.015321229311409005,
+              "median_m": 0.07899173848062693,
+              "p90_m": 0.2980400539627708,
+              "p95_m": 0.40911602029942873,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "other_movement_policy": {
+          "name": "Other policy, narrative, member-capacity, and regrant activity",
+          "use_type": "unresolved advocacy portfolio",
+          "spend_basis": "The platform is broad, but no evidence supports treating the donor dollar as direct health, education, housing, or employment delivery.",
+          "causal_basis": "Centered at zero pending an identified policy, implementation, and counterfactual; organizational activity is not an endpoint.",
+          "source_urls": [
+            "https://m4bl.org/policy-platforms/"
+          ],
+          "marginal_share": {
+            "mean": 0.1223247923001939,
+            "p10": 0.07692732670475896,
+            "median": 0.11824046876500263,
+            "p90": 0.17381416190908672
+          },
+          "impact": {
+            "mean_m": -4.7718926371076426e-05,
+            "p05_m": -0.015589676080661582,
+            "p10_m": -0.010014792684909474,
+            "median_m": -1.4370333590987312e-05,
+            "p90_m": 0.00987718756312432,
+            "p95_m": 0.015491340033974602,
+            "probability_net_harm": 0.501672,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unresolved_policy_value": {
+              "name": "Unresolved implemented-policy value",
+              "mean_m": -4.7718926371076426e-05,
+              "p05_m": -0.015589676080661582,
+              "p10_m": -0.010014792684909474,
+              "median_m": -1.4370333590987312e-05,
+              "p90_m": 0.00987718756312432,
+              "p95_m": 0.015491340033974602,
+              "probability_net_harm": 0.501672,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "transition_reserve_admin": {
+          "name": "Transition, administration, and retained organizational runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "The new entity reported $15.9m revenue, $2.76m expense, and $13.1m net assets in 2024; most revenue came from its former fiscal sponsor.",
+          "causal_basis": "No immediate independent benefit; eventual agenda effects belong in the policy packages.",
+          "source_urls": [
+            "https://projects.propublica.org/nonprofits/organizations/884261393"
+          ],
+          "marginal_share": {
+            "mean": 0.3036629926780113,
+            "p10": 0.22580636313820074,
+            "median": 0.30229945156504845,
+            "p90": 0.3828520494722355
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "org": "Community Justice Exchange / National Bail Fund Network",
+      "slug": "cje_nbfn",
+      "gift_m": null,
+      "gift_year": 2022,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "very low; CJE is fiscally sponsored and separates restricted bail appeals from unrestricted support, without a public project budget",
+      "per_marginal_1m": {
+        "mean_m": -0.515446305121274,
+        "p05_m": -3.4205694450392334,
+        "p10_m": -2.2923269305254386,
+        "median_m": -0.2186880930192277,
+        "p90_m": 0.8961659155072376,
+        "p95_m": 1.3616913165882016,
+        "probability_net_harm": 0.604568,
+        "probability_harm_gt_10m_per_1m": 0.001376,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "abolition_network_campaigns": {
+          "name": "Network stewardship, technical assistance, and campaigns against bail/detention",
+          "use_type": "coupled advocacy/network package",
+          "spend_basis": "Unrestricted CJE gifts principally support network and abolition infrastructure; the network rejects detention and coercive alternatives, and direct bail has separate donation routes.",
+          "causal_basis": "Network capacity receives the sign of the release/detention policies it scales; it is not a separate positive outcome.",
+          "source_urls": [
+            "https://www.communityjusticeexchange.org/en/donate",
+            "https://www.communityjusticeexchange.org/en/issues",
+            "https://www.communityjusticeexchange.org/en/national-bail-fund-network"
+          ],
+          "marginal_share": {
+            "mean": 0.6845904549106452,
+            "p10": 0.6155916099297917,
+            "median": 0.6830115611077232,
+            "p90": 0.7558647581116028
+          },
+          "impact": {
+            "mean_m": -0.5577462198947299,
+            "p05_m": -3.364267482153423,
+            "p10_m": -2.218402946132949,
+            "median_m": -0.1940360309403483,
+            "p90_m": 0.6186102310166435,
+            "p95_m": 1.0793392064866192,
+            "probability_net_harm": 0.6432,
+            "probability_harm_gt_10m_per_1m": 0.001324,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "liberty_plea_employment": {
+              "name": "Liberty, plea, employment, and family benefit",
+              "mean_m": 0.7681788154267534,
+              "p05_m": 0.0704181012667539,
+              "p10_m": 0.1129749453051101,
+              "median_m": 0.5092272863504115,
+              "p90_m": 1.7603020008600523,
+              "p95_m": 2.361626867836642,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 4e-06
+            },
+            "crime_victim": {
+              "name": "Appearance, offending, and victimization effect under heterogeneous eligibility",
+              "mean_m": -1.3259250353214833,
+              "p05_m": -4.8634825048972345,
+              "p10_m": -3.432328166015754,
+              "median_m": -0.6981367890421302,
+              "p90_m": -0.04354100417528656,
+              "p95_m": 0.01805133035610712,
+              "probability_net_harm": 0.938892,
+              "probability_harm_gt_10m_per_1m": 0.004876,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "direct_bail_bond": {
+          "name": "Direct or regranted bail and immigration-bond release",
+          "use_type": "direct release",
+          "spend_basis": "Possible for NBFN-linked gifts but not a safe default for unrestricted CJE support; public materials show distinct restricted funds.",
+          "causal_basis": "One additional release; no assumption of standardized risk screening or follow-up.",
+          "source_urls": [
+            "https://www.communityjusticeexchange.org/en/donate",
+            "https://www.communityjusticeexchange.org/en/nbfn-directory",
+            "https://www.communityjusticeexchange.org/nbfn-bondreferral-intake"
+          ],
+          "marginal_share": {
+            "mean": 0.11207899259541916,
+            "p10": 0.051753401777786576,
+            "median": 0.1108454305301799,
+            "p90": 0.17368894395425624
+          },
+          "impact": {
+            "mean_m": 0.042299914773455946,
+            "p05_m": -0.7809006180415802,
+            "p10_m": -0.5098703863746751,
+            "median_m": 0.050208616659978826,
+            "p90_m": 0.5821731334695626,
+            "p95_m": 0.8253676882913359,
+            "probability_net_harm": 0.427832,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "liberty_plea_employment": {
+              "name": "Liberty, plea, employment, and family benefit",
+              "mean_m": 0.4448423097122067,
+              "p05_m": 0.07053180382164038,
+              "p10_m": 0.10351698741316571,
+              "median_m": 0.34068910078195835,
+              "p90_m": 0.9201206709671037,
+              "p95_m": 1.1791213322656795,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "crime_appearance": {
+              "name": "Appearance, offending, and victimization effect",
+              "mean_m": -0.4025423949387507,
+              "p05_m": -1.430126984135827,
+              "p10_m": -1.0594100219419327,
+              "median_m": -0.24399549216211514,
+              "p90_m": 0.026771358303081427,
+              "p95_m": 0.08299320700822596,
+              "probability_net_harm": 0.8569,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "sponsorship_admin_reserve": {
+          "name": "Fiscal sponsorship, administration, and delayed expenditure",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Tides sponsorship fees and project-level reserve timing are not separately disclosed.",
+          "causal_basis": "No independent value beyond the agenda packages.",
+          "source_urls": [
+            "https://www.tides.org/what-we-do/fiscal-sponsorship/"
+          ],
+          "marginal_share": {
+            "mean": 0.20333055249393567,
+            "p10": 0.141965754111175,
+            "median": 0.20325035386592494,
+            "p90": 0.26410333665760916
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "org": "Right to the City Alliance",
+      "slug": "right_to_the_city",
+      "gift_m": 6.0,
+      "gift_year": 2023,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "low to moderate for accounting uses; low for campaign-specific marginal allocation",
+      "per_marginal_1m": {
+        "mean_m": -2.4780347244017946,
+        "p05_m": -9.58822030022134,
+        "p10_m": -6.777639127341767,
+        "median_m": -1.3326617330657144,
+        "p90_m": 0.2319801709375596,
+        "p95_m": 0.6394740763490663,
+        "probability_net_harm": 0.843088,
+        "probability_harm_gt_10m_per_1m": 0.045456,
+        "probability_benefit_gt_10m_per_1m": 3.2e-05
+      },
+      "marginal_uses": {
+        "rent_tenant_power_bundle": {
+          "name": "Rent caps, just cause, tenant power, and related regulatory campaigns",
+          "use_type": "coupled housing-policy package",
+          "spend_basis": "RTTC mainly funds staff, local organizing grants, contractors, and convening; it does not itself construct material housing. Public strategy bundles stabilization and tenant power.",
+          "causal_basis": "Incumbent stability and eviction insurance are counted with supply, maintenance, mobility, and outsider costs on the same affected-unit scale.",
+          "source_urls": [
+            "https://www.righttothecity.org/resources/hfa-translocal-tracks",
+            "https://www.aeaweb.org/articles?id=10.1257/aer.20181289"
+          ],
+          "marginal_share": {
+            "mean": 0.4397383402384085,
+            "p10": 0.38102857089029896,
+            "median": 0.4401003381041042,
+            "p90": 0.4976867297847868
+          },
+          "impact": {
+            "mean_m": -2.695476015308781,
+            "p05_m": -9.801734677721516,
+            "p10_m": -6.98493619131092,
+            "median_m": -1.5353181489485073,
+            "p90_m": -0.04144713603328456,
+            "p95_m": 0.2959664140556787,
+            "probability_net_harm": 0.91198,
+            "probability_harm_gt_10m_per_1m": 0.04772,
+            "probability_benefit_gt_10m_per_1m": 3.2e-05
+          },
+          "components": {
+            "incumbent_stability": {
+              "name": "Incumbent stability, displacement, and eviction-insurance value",
+              "mean_m": 1.9875592884670061,
+              "p05_m": 0.1746310605110356,
+              "p10_m": 0.2817522006354707,
+              "median_m": 1.2963992593550295,
+              "p90_m": 4.580256473944417,
+              "p95_m": 6.192127521697643,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.010528
+            },
+            "supply_misallocation": {
+              "name": "Supply, conversion, misallocation, maintenance, and outsider costs",
+              "mean_m": -4.0868059946758875,
+              "p05_m": -12.74762561512419,
+              "p10_m": -9.457248451405432,
+              "median_m": -2.6741415043684835,
+              "p90_m": -0.5666876464795659,
+              "p95_m": -0.34885502449742223,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.08902,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "administrative_cost": {
+              "name": "Administrative and compliance resource cost",
+              "mean_m": -0.5962293090998998,
+              "p05_m": -1.9376339961541948,
+              "p10_m": -1.4125274830137053,
+              "median_m": -0.36828312512654887,
+              "p90_m": -0.07040796779811948,
+              "p95_m": -0.04167190072752817,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "tenant_protection_organizing": {
+          "name": "Tenant organizing, code enforcement, just-cause implementation, and defense support",
+          "use_type": "mixed direct/advocacy package",
+          "spend_basis": "Local general-support grants and central organizing are real; direct legal representation is not shown as RTTC's dominant delivered product.",
+          "causal_basis": "Household benefit includes stability and enforcement, net of delay or supply/compliance effects.",
+          "source_urls": [
+            "https://www.righttothecity.org/homes-for-all"
+          ],
+          "marginal_share": {
+            "mean": 0.19542747927783488,
+            "p10": 0.14737085067082947,
+            "median": 0.19552765415917095,
+            "p90": 0.2423224083016628
+          },
+          "impact": {
+            "mean_m": 0.21085265467934924,
+            "p05_m": 0.0037680144127629264,
+            "p10_m": 0.014502307225802421,
+            "median_m": 0.123772331147703,
+            "p90_m": 0.5219808644116385,
+            "p95_m": 0.7215495806955349,
+            "probability_net_harm": 0.03614,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "housing_stability": {
+              "name": "Housing stability and rights-enforcement benefit",
+              "mean_m": 0.258099001818154,
+              "p05_m": 0.019277454405232472,
+              "p10_m": 0.032436127424277074,
+              "median_m": 0.16312254597028675,
+              "p90_m": 0.6065931678476443,
+              "p95_m": 0.8220007828134889,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "delay_supply_cost": {
+              "name": "Delay of justified possession and marginal supply/compliance cost",
+              "mean_m": -0.04724634713880473,
+              "p05_m": -0.15649841372559975,
+              "p10_m": -0.11380650960448842,
+              "median_m": -0.02827150168347495,
+              "p90_m": -0.005089425408500637,
+              "p95_m": -0.0029607772834317715,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "social_housing_preservation": {
+          "name": "Social/public housing, land-trust, and preservation advocacy",
+          "use_type": "housing-policy advocacy package",
+          "spend_basis": "RTTC advocates and organizes for public/CLT housing; it should not be credited as though the donor dollar builds units.",
+          "causal_basis": "Only implemented incremental homes preserved/created count, net of subsidy and displaced public spending.",
+          "source_urls": [
+            "https://www.righttothecity.org/resources/hfa-translocal-tracks"
+          ],
+          "marginal_share": {
+            "mean": 0.1887516133583022,
+            "p10": 0.14201661437484567,
+            "median": 0.187315389248121,
+            "p90": 0.23712530350897099
+          },
+          "impact": {
+            "mean_m": 0.006588636227636916,
+            "p05_m": -0.007832366847590262,
+            "p10_m": -0.0036785320470046783,
+            "median_m": 0.002888581410625368,
+            "p90_m": 0.021972177287616943,
+            "p95_m": 0.03264786280882629,
+            "probability_net_harm": 0.256712,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "incremental_housing": {
+              "name": "Net access and stability from incremental units",
+              "mean_m": 0.01569026180750178,
+              "p05_m": 0.0009935602384182252,
+              "p10_m": 0.0017035561637007356,
+              "median_m": 0.009535582660194086,
+              "p90_m": 0.03740257449606401,
+              "p95_m": 0.05159041158936068,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "public_opportunity_cost": {
+              "name": "Subsidy and displaced-public-spending cost not already netted",
+              "mean_m": -0.009101625579864863,
+              "p05_m": -0.030445912367444435,
+              "p10_m": -0.021884501553219794,
+              "median_m": -0.005427088518860481,
+              "p90_m": -0.0009571802895909827,
+              "p95_m": -0.0005536668994580289,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "convening_admin_retention": {
+          "name": "Administration, fundraising, retained assets, and untraced convening expense",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 expenses included substantial compensation, conferences, contractors, travel, and roughly 20% management/fundraising; unrestricted assets were $17.27m.",
+          "causal_basis": "No final outcome can be assigned from public records; any traceable convening effect belongs in the three identified policy packages.",
+          "source_urls": [
+            "https://pdf.guidestar.org/PDF_Images/2024/943/462/2024-943462187-202512939349300956-9.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.17608256712545436,
+            "p10": 0.13525078932010048,
+            "median": 0.1746674173511757,
+            "p90": 0.21862352386868839
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": -14.868208346410768,
+        "p05_m": -57.52932180132804,
+        "p10_m": -40.6658347640506,
+        "median_m": -7.995970398394286,
+        "p90_m": 1.3918810256253575,
+        "p95_m": 3.8368444580943977,
+        "probability_net_harm": 0.843088,
+        "probability_gift_harm_gt_10m": 0.444772,
+        "probability_gift_benefit_gt_10m": 0.014248,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    },
+    {
+      "org": "Communities Transforming Policing Fund",
+      "slug": "ctpf",
+      "gift_m": null,
+      "gift_year": 2021,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for fund-level regranting; low for grantee causal allocation and outcomes",
+      "per_marginal_1m": {
+        "mean_m": -2.3882322836532373,
+        "p05_m": -7.910644224330361,
+        "p10_m": -5.760198679837428,
+        "median_m": -1.4589188448528545,
+        "p90_m": -0.21120994022680686,
+        "p95_m": -0.09114606312252582,
+        "probability_net_harm": 0.97858,
+        "probability_harm_gt_10m_per_1m": 0.026072,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "police_transformation_regrants": {
+          "name": "Regrants for police divestment, accountability, decriminalization, and organizing",
+          "use_type": "coupled regranted advocacy package",
+          "spend_basis": "CTPF is mainly a regrantor, but Borealis reports that most partners focus on organizing/advocacy rather than service delivery.",
+          "causal_basis": "Accountability, capacity reduction, avoided enforcement, and any implemented substitute are valued as one campaign outcome.",
+          "source_urls": [
+            "https://borealisphilanthropy.org/about-us/2024-annual-report/",
+            "https://borealisphilanthropy.org/news-and-views/the-communities-transforming-policing-fund-grants-4-2-million-to-37-grassroots-organizations-through-participatory-grantmaking-process/",
+            "https://borealisphilanthropy.org/news-and-views/borealis-philanthropys-communities-transforming-policing-fund-mobilizes-4-45-million-to-48-grassroots-organizations-reimagining-community-safety-through-participatory-grantmaking-process/"
+          ],
+          "marginal_share": {
+            "mean": 0.6847284780136497,
+            "p10": 0.6264534277714988,
+            "median": 0.6835467772290327,
+            "p90": 0.7449065988008347
+          },
+          "impact": {
+            "mean_m": -2.4072574554594652,
+            "p05_m": -7.933791512894693,
+            "p10_m": -5.7765799235488124,
+            "median_m": -1.4781259775892892,
+            "p90_m": -0.2308657975905602,
+            "p95_m": -0.11136824100048634,
+            "probability_net_harm": 0.984628,
+            "probability_harm_gt_10m_per_1m": 0.026252,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "crime_response_loss": {
+              "name": "Lost effective serious-crime police capacity",
+              "mean_m": -3.0612167904566854,
+              "p05_m": -9.366781516195534,
+              "p10_m": -7.00383297404836,
+              "median_m": -2.0439700718781104,
+              "p90_m": -0.434725515852564,
+              "p95_m": -0.26769180615937405,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.041844,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "enforcement_harm_avoided": {
+              "name": "Avoided low-value enforcement and coercion",
+              "mean_m": 0.43687897260756803,
+              "p05_m": 0.0289152423922982,
+              "p10_m": 0.04969340686174893,
+              "median_m": 0.26965343226661653,
+              "p90_m": 1.0396130482842976,
+              "p95_m": 1.4229801186924023,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "implemented_substitute": {
+              "name": "Net value of actually delivered and timely substitutes",
+              "mean_m": 0.21708036238965173,
+              "p05_m": -0.43303478250611926,
+              "p10_m": -0.23903353301718885,
+              "median_m": 0.08143668575140581,
+              "p90_m": 0.857391002599823,
+              "p95_m": 1.283249924630224,
+              "probability_net_harm": 0.334132,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "direct_safety_healing_legal": {
+          "name": "Direct safety, healing, security, and legal-support grants",
+          "use_type": "heterogeneous direct/regranted support",
+          "spend_basis": "Borealis reports some rapid-response, healing, and security funding, but this is a minority of the causal portfolio.",
+          "causal_basis": "No generic community-safety premium; unit is a funded program-equivalent with a wide sign-crossing value.",
+          "source_urls": [
+            "https://borealisphilanthropy.org/about-us/2024-annual-report/"
+          ],
+          "marginal_share": {
+            "mean": 0.11827226249823815,
+            "p10": 0.07506663618717614,
+            "median": 0.11586326368391071,
+            "p90": 0.164982283963413
+          },
+          "impact": {
+            "mean_m": 0.019025171806227842,
+            "p05_m": -0.025348285272470773,
+            "p10_m": -0.014243172031664841,
+            "median_m": 0.008970171066760419,
+            "p90_m": 0.0657268968455723,
+            "p95_m": 0.09528396983432892,
+            "probability_net_harm": 0.299104,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "delivered_program_value": {
+              "name": "Net delivered-program value",
+              "mean_m": 0.019025171806227842,
+              "p05_m": -0.025348285272470773,
+              "p10_m": -0.014243172031664841,
+              "median_m": 0.008970171066760419,
+              "p90_m": 0.0657268968455723,
+              "p95_m": 0.09528396983432892,
+              "probability_net_harm": 0.299104,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "intermediary_capacity_admin": {
+          "name": "Intermediary overhead, reserves, and untraced capacity spending",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Borealis-wide grants were about 66% of expense; a dedicated fund likely regrants more, but project fees are undisclosed.",
+          "causal_basis": "No final outcome can be assigned from public records; any traceable capacity effect belongs in the regranted policy or direct-support packages.",
+          "source_urls": [
+            "https://www.causeiq.com/organizations/borealis-philanthropy%2C464598642/"
+          ],
+          "marginal_share": {
+            "mean": 0.19699925948811217,
+            "p10": 0.14057121988175889,
+            "median": 0.19801217857992875,
+            "p90": 0.250939210218737
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "org": "Spark Justice Fund",
+      "slug": "spark_justice",
+      "gift_m": null,
+      "gift_year": 2021,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for regrant share and named grantee strategies; low for downstream case mix and policy attribution",
+      "per_marginal_1m": {
+        "mean_m": -0.7112814651226922,
+        "p05_m": -5.031527749803251,
+        "p10_m": -3.289308901246342,
+        "median_m": -0.25335457154769203,
+        "p90_m": 1.276289959022777,
+        "p95_m": 2.047186184238247,
+        "probability_net_harm": 0.59684,
+        "probability_harm_gt_10m_per_1m": 0.008144,
+        "probability_benefit_gt_10m_per_1m": 0.000136
+      },
+      "marginal_uses": {
+        "decarceration_jail_closure_regrants": {
+          "name": "Regrants for decarceration, jail closure, bail abolition, and budget organizing",
+          "use_type": "coupled regranted advocacy package",
+          "spend_basis": "Recent award lists are overwhelmingly flexible support for organizing and policy change, not replacement-safety service delivery.",
+          "causal_basis": "Per release/custody-year values combine liberty and support with the offense/risk-dependent victimization tail.",
+          "source_urls": [
+            "https://borealisphilanthropy.org/news-and-views/spark-justice-fund-announces-1-1m-in-awards-to-9-grassroots-organizations-working-towards-transformative-community-led-visions-of-justice/",
+            "https://borealisphilanthropy.org/funding/previous-funds/spark-justice-fund/",
+            "https://borealisphilanthropy.org/news-and-views/spark-justice-fund-grants-2025/"
+          ],
+          "marginal_share": {
+            "mean": 0.7338484931429112,
+            "p10": 0.68089719894773,
+            "median": 0.7333538081072751,
+            "p90": 0.7874631472188149
+          },
+          "impact": {
+            "mean_m": -0.7459886507551003,
+            "p05_m": -5.033524845163053,
+            "p10_m": -3.2781742169786785,
+            "median_m": -0.2381535596735115,
+            "p90_m": 1.1395487022036,
+            "p95_m": 1.927538845602599,
+            "probability_net_harm": 0.615692,
+            "probability_harm_gt_10m_per_1m": 0.008112,
+            "probability_benefit_gt_10m_per_1m": 0.000132
+          },
+          "components": {
+            "liberty_plea_family": {
+              "name": "Liberty, plea, employment, and family benefit",
+              "mean_m": 1.1587143809383658,
+              "p05_m": 0.09910364388056933,
+              "p10_m": 0.1603397671435506,
+              "median_m": 0.7570872301881468,
+              "p90_m": 2.680438641226209,
+              "p95_m": 3.617436455478743,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.000312
+            },
+            "public_safety": {
+              "name": "Offense/risk-dependent offending and victimization",
+              "mean_m": -2.231682168207197,
+              "p05_m": -7.921023692270499,
+              "p10_m": -5.613536148751255,
+              "median_m": -1.2324350359814524,
+              "p90_m": -0.13099780332763442,
+              "p95_m": -0.03977701459620726,
+              "probability_net_harm": 0.968816,
+              "probability_harm_gt_10m_per_1m": 0.027104,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "actual_support": {
+              "name": "Reentry or support actually delivered with release",
+              "mean_m": 0.32697913651373084,
+              "p05_m": 0.019424433702746706,
+              "p10_m": 0.03360773447171271,
+              "median_m": 0.19366656464070736,
+              "p90_m": 0.7926604256173004,
+              "p95_m": 1.100414253546808,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "direct_bail_mutual_aid": {
+          "name": "Direct bail, mutual aid, or service-defined grants",
+          "use_type": "direct/regranted support",
+          "spend_basis": "Only a minority of recent named grantees are clearly bail funds or direct-service providers.",
+          "causal_basis": "Direct release is modeled separately only for the small service-defined share.",
+          "source_urls": [
+            "https://borealisphilanthropy.org/news-and-views/spark-justice-fund-announces-1-1m-in-awards-to-9-grassroots-organizations-working-towards-transformative-community-led-visions-of-justice/"
+          ],
+          "marginal_share": {
+            "mean": 0.09179409542502273,
+            "p10": 0.0523591739033379,
+            "median": 0.09006381826933765,
+            "p90": 0.13355324691405748
+          },
+          "impact": {
+            "mean_m": 0.034707185632408225,
+            "p05_m": -0.6343972751073029,
+            "p10_m": -0.42205584929880524,
+            "median_m": 0.047689632330152915,
+            "p90_m": 0.47287601944719204,
+            "p95_m": 0.6575764920703762,
+            "probability_net_harm": 0.426464,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "liberty_plea_employment": {
+              "name": "Liberty, plea, employment, and family benefit",
+              "mean_m": 0.36409711262701355,
+              "p05_m": 0.07157762156870477,
+              "p10_m": 0.09862607244079881,
+              "median_m": 0.28593186298232287,
+              "p90_m": 0.7301056615555502,
+              "p95_m": 0.9248007839624804,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "crime_appearance": {
+              "name": "Appearance, offending, and victimization effect",
+              "mean_m": -0.3293899269946053,
+              "p05_m": -1.1427920335579875,
+              "p10_m": -0.8520989951561582,
+              "median_m": -0.21008796580941386,
+              "p90_m": 0.02417006883138352,
+              "p95_m": 0.06880195864608041,
+              "probability_net_harm": 0.855344,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "intermediary_admin_capacity": {
+          "name": "Borealis overhead, reserves, and untraced capacity spending",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Borealis does not publish Spark-specific operating percentages; the fund sunset in 2025.",
+          "causal_basis": "No final outcome can be assigned from public records; any traceable capacity effect belongs in the regranted policy or direct-support packages.",
+          "source_urls": [
+            "https://borealisphilanthropy.org/resource/the-true-cost-of-supporting-social-justice-collaborativefunds/"
+          ],
+          "marginal_share": {
+            "mean": 0.1743574114320661,
+            "p10": 0.1271082790331263,
+            "median": 0.17399021166734926,
+            "p90": 0.22153736798538684
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "org": "Center for Policing Equity",
+      "slug": "center_policing_equity",
+      "gift_m": 25.0,
+      "gift_year": 2020,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for organizational uses; very low for final outcomes",
+      "per_marginal_1m": {
+        "mean_m": -0.05250550745071019,
+        "p05_m": -0.23583121836536028,
+        "p10_m": -0.1774902897833328,
+        "median_m": -0.03940395449786195,
+        "p90_m": 0.05256756845849212,
+        "p95_m": 0.0899438294246914,
+        "probability_net_harm": 0.720744,
+        "probability_harm_gt_10m_per_1m": 0.0,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "department_data_accountability": {
+          "name": "Department data, supervision, accountability, and technical assistance",
+          "use_type": "department-engagement package",
+          "spend_basis": "CPE reported 28% Justice Partnerships and 23% Science & Technology in 2024; it does not directly regrant or deliver community services.",
+          "causal_basis": "One department-year engagement includes reduced harmful enforcement and possible compliance burden, gaming, or withdrawal together.",
+          "source_urls": [
+            "https://policingequity.org/wp-content/uploads/2025/07/2024-Annual-Report.pdf",
+            "https://policingequity.org/advancing-transparency-and-equity-in-watertown-a-new-justice-navigator-assessment/"
+          ],
+          "marginal_share": {
+            "mean": 0.388539753725238,
+            "p10": 0.33933954885343254,
+            "median": 0.38837303219731745,
+            "p90": 0.4378054432957963
+          },
+          "impact": {
+            "mean_m": -0.02181578030819384,
+            "p05_m": -0.17956764446257797,
+            "p10_m": -0.12414683460784388,
+            "median_m": -0.0109185634078647,
+            "p90_m": 0.06568581194914158,
+            "p95_m": 0.10398083816481579,
+            "probability_net_harm": 0.595664,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "enforcement_accountability": {
+              "name": "Reduced harmful enforcement, force, and disparity",
+              "mean_m": 0.07182714413339521,
+              "p05_m": 0.00727499321713806,
+              "p10_m": 0.011460478607990661,
+              "median_m": 0.0493582957762696,
+              "p90_m": 0.16198944935235776,
+              "p95_m": 0.21370323792163887,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "implementation_underenforcement": {
+              "name": "Implementation cost, gaming, and loss of effective activity",
+              "mean_m": -0.09364292444158905,
+              "p05_m": -0.28374913976212834,
+              "p10_m": -0.21338280406885687,
+              "median_m": -0.06317975825330104,
+              "p90_m": -0.013785558286044157,
+              "p95_m": -0.008557068857747659,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "public_safety_redesign": {
+          "name": "Policy/community engagement and public-safety redesign",
+          "use_type": "coupled redesign package",
+          "spend_basis": "CPE reported 28% Policy & Community Engagement and explicitly targets alternative response and low-level traffic while retaining a serious-violence role.",
+          "causal_basis": "Replacement benefits and any lost response capacity share one jurisdiction-year implementation draw.",
+          "source_urls": [
+            "https://policingequity.org/wp-content/uploads/2025/07/2024-Annual-Report.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.2756414300314931,
+            "p10": 0.23197300549912306,
+            "median": 0.27537563339054805,
+            "p90": 0.3192031627299337
+          },
+          "impact": {
+            "mean_m": -0.0323903909358584,
+            "p05_m": -0.12786897123041707,
+            "p10_m": -0.09240287324101075,
+            "median_m": -0.0196075537121589,
+            "p90_m": 0.008616937171031793,
+            "p95_m": 0.0207967150715565,
+            "probability_net_harm": 0.813932,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "alternative_response": {
+              "name": "Net value of implemented alternative response and better allocation",
+              "mean_m": 0.009209095032191908,
+              "p05_m": -0.031185199806612197,
+              "p10_m": -0.019072101163731658,
+              "median_m": 0.004689252330678189,
+              "p90_m": 0.04341154335676205,
+              "p95_m": 0.06306383277684896,
+              "probability_net_harm": 0.364344,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "capacity_response_loss": {
+              "name": "Lost effective response or deterrence",
+              "mean_m": -0.04159948596805031,
+              "p05_m": -0.1317921044176647,
+              "p10_m": -0.09759485655669685,
+              "median_m": -0.02669194162467483,
+              "p90_m": -0.005239924902511294,
+              "p95_m": -0.0031369666632376737,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "research_tools": {
+          "name": "Research, public tools, and field communication",
+          "use_type": "intermediate knowledge product",
+          "spend_basis": "Science/technology outputs may inform departments but are not final outcomes.",
+          "causal_basis": "Centered near zero absent measured adoption and outcome effects.",
+          "source_urls": [
+            "https://policingequity.org/what-we-do/"
+          ],
+          "marginal_share": {
+            "mean": 0.13165225380059575,
+            "p10": 0.09984857913203862,
+            "median": 0.1298926309651452,
+            "p90": 0.16606199901222143
+          },
+          "impact": {
+            "mean_m": 0.001700663793342056,
+            "p05_m": -0.007229085619914584,
+            "p10_m": -0.004504909311305064,
+            "median_m": 0.0007446994346602974,
+            "p90_m": 0.009158508498617993,
+            "p95_m": 0.013521482019534913,
+            "probability_net_harm": 0.398316,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "knowledge_value": {
+              "name": "Downstream net value of adopted knowledge products",
+              "mean_m": 0.001700663793342056,
+              "p05_m": -0.007229085619914584,
+              "p10_m": -0.004504909311305064,
+              "median_m": 0.0007446994346602974,
+              "p90_m": 0.009158508498617993,
+              "p95_m": 0.013521482019534913,
+              "probability_net_harm": 0.398316,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "runway_operations_fundraising": {
+          "name": "Operations, fundraising, and extension of accumulated runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 revenue was far below expense after substantial accumulated net assets; reported uses included 15% operations and 6% fundraising.",
+          "causal_basis": "No independent outcome credit.",
+          "source_urls": [
+            "https://policingequity.org/wp-content/uploads/2025/07/2024-Annual-Report.pdf",
+            "https://policingequity.org/wp-content/uploads/2025/02/2023-CENTER-FOR-POLICING-EQUITY-FORM-990-PDC.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.20416656244267306,
+            "p10": 0.1563372415835687,
+            "median": 0.20213389931517128,
+            "p90": 0.25471631451782845
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": -1.3126376862677547,
+        "p05_m": -5.8957804591340075,
+        "p10_m": -4.4372572445833205,
+        "median_m": -0.9850988624465489,
+        "p90_m": 1.3141892114623033,
+        "p95_m": 2.2485957356172848,
+        "probability_net_harm": 0.720744,
+        "probability_gift_harm_gt_10m": 0.00738,
+        "probability_gift_benefit_gt_10m": 0.00036,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    },
+    {
+      "org": "Communities for Just Schools Fund",
+      "slug": "cjsf",
+      "gift_m": 10.0,
+      "gift_year": 2022,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for regrant share; low for grantee agenda mix because the fiscally sponsored project has no separable Form 990",
+      "per_marginal_1m": {
+        "mean_m": -0.06349264967718889,
+        "p05_m": -0.4104465648129135,
+        "p10_m": -0.27384676497283356,
+        "median_m": -0.02728497540939472,
+        "p90_m": 0.09813874867812378,
+        "p95_m": 0.16566636630155263,
+        "probability_net_harm": 0.634396,
+        "probability_harm_gt_10m_per_1m": 0.0,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "school_safety_discipline_bundle": {
+          "name": "Police-free schools, discipline reform, and advocated replacements",
+          "use_type": "single coupled regranted policy package",
+          "spend_basis": "CJSF made $3.3m in 2025 grants to organizing groups; grantees advocate for, rather than generally operate, mental-health/restorative replacements.",
+          "causal_basis": "Police removal, avoided exclusion, and replacement implementation share the same school-year policy-success draw.",
+          "source_urls": [
+            "https://www.cjsfund.org/wp-content/uploads/2026/01/CJSF_AnnualReport_final-digital.pdf",
+            "https://www.cjsfund.org/wp-content/uploads/2025/08/SI.Report_CFJS.06.04.24-FINAL.pdf",
+            "https://www.campbellcollaboration.org/review/policing-schools-strategies-primary-and-secondary-schools/",
+            "https://www.rand.org/pubs/research_reports/RR2840.html"
+          ],
+          "marginal_share": {
+            "mean": 0.42490754992507007,
+            "p10": 0.3689146617357185,
+            "median": 0.424126772736354,
+            "p90": 0.4814726450128295
+          },
+          "impact": {
+            "mean_m": -0.06348183468630612,
+            "p05_m": -0.40922781169633304,
+            "p10_m": -0.2727871199199803,
+            "median_m": -0.02461316680652178,
+            "p90_m": 0.0944123087179837,
+            "p95_m": 0.16350435097657537,
+            "probability_net_harm": 0.640352,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "exclusion_arrest_avoided": {
+              "name": "Avoided arrest, exclusion, and harmful school contact",
+              "mean_m": 0.08015205685225191,
+              "p05_m": 0.005733591984874855,
+              "p10_m": 0.009633516581228827,
+              "median_m": 0.05016042809928403,
+              "p90_m": 0.18964032691435645,
+              "p95_m": 0.25801537856333445,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "school_safety_loss": {
+              "name": "Lost response or deterrence in affected schools",
+              "mean_m": -0.17220603325716438,
+              "p05_m": -0.6011455032485887,
+              "p10_m": -0.42961916866129707,
+              "median_m": -0.09709469538411258,
+              "p90_m": -0.010729919276534286,
+              "p95_m": -0.003294665918134467,
+              "probability_net_harm": 0.968892,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "replacement_implementation": {
+              "name": "Net mental-health/restorative value actually funded and implemented",
+              "mean_m": 0.028572141718606336,
+              "p05_m": -0.0561411731302652,
+              "p10_m": -0.031389350783627805,
+              "median_m": 0.011567189663139058,
+              "p90_m": 0.11151258962562707,
+              "p95_m": 0.16672328429598995,
+              "probability_net_harm": 0.334044,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "public_school_funding_organizing": {
+          "name": "Public-school funding, anti-closure, and anti-privatization organizing",
+          "use_type": "unresolved regranted advocacy",
+          "spend_basis": "A material grantee agenda, but the fund does not report attributable funding, implementation, or academic outcomes.",
+          "causal_basis": "Centered at zero until exact policies and opportunity costs are specified.",
+          "source_urls": [
+            "https://www.cjsfund.org/about-us"
+          ],
+          "marginal_share": {
+            "mean": 0.2156765191634007,
+            "p10": 0.16801250453842975,
+            "median": 0.21573642759944728,
+            "p90": 0.26248365909529514
+          },
+          "impact": {
+            "mean_m": 3.5513017544910665e-06,
+            "p05_m": -0.025953650719946875,
+            "p10_m": -0.01649544954854057,
+            "median_m": -6.915177995227652e-07,
+            "p90_m": 0.01645673849948306,
+            "p95_m": 0.02604480671147443,
+            "probability_net_harm": 0.500056,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "implemented_policy_value": {
+              "name": "Net implemented-policy value",
+              "mean_m": 3.5513017544910665e-06,
+              "p05_m": -0.025953650719946875,
+              "p10_m": -0.01649544954854057,
+              "median_m": -6.915177995227652e-07,
+              "p90_m": 0.01645673849948306,
+              "p95_m": 0.02604480671147443,
+              "probability_net_harm": 0.500056,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "other_education_advocacy": {
+          "name": "Curriculum, gender, immigrant, youth-power, and broader education advocacy",
+          "use_type": "unresolved regranted advocacy",
+          "spend_basis": "Public portfolio descriptions are broad and do not support a generic positive effect.",
+          "causal_basis": "Centered at zero pending exact intervention and measured outcome.",
+          "source_urls": [
+            "https://www.cjsfund.org/about-us"
+          ],
+          "marginal_share": {
+            "mean": 0.1959962055169018,
+            "p10": 0.14796837460273773,
+            "median": 0.1961920439826577,
+            "p90": 0.2431553568532303
+          },
+          "impact": {
+            "mean_m": -1.4366292637243288e-05,
+            "p05_m": -0.023667195230555986,
+            "p10_m": -0.015042697468478325,
+            "median_m": 1.309045401488979e-07,
+            "p90_m": 0.01501049502433889,
+            "p95_m": 0.02352233845685536,
+            "probability_net_harm": 0.49998,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "implemented_policy_value": {
+              "name": "Net implemented-policy value",
+              "mean_m": -1.4366292637243288e-05,
+              "p05_m": -0.023667195230555986,
+              "p10_m": -0.015042697468478325,
+              "median_m": 1.309045401488979e-07,
+              "p90_m": 0.01501049502433889,
+              "p95_m": 0.02352233845685536,
+              "probability_net_harm": 0.49998,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "sponsor_field_admin": {
+          "name": "Fiscal sponsorship, field-building, grant administration, and reserves",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Project-level audited overhead and reserves are unavailable; public reporting indicates partner capacity and central field-building beyond grants.",
+          "causal_basis": "No independent endpoint credit.",
+          "source_urls": [
+            "https://www.cjsfund.org/our-impact"
+          ],
+          "marginal_share": {
+            "mean": 0.16341972539462746,
+            "p10": 0.11994026309698773,
+            "median": 0.16264002046683396,
+            "p90": 0.20745378572254977
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": -0.6349264967718888,
+        "p05_m": -4.104465648129135,
+        "p10_m": -2.7384676497283356,
+        "median_m": -0.2728497540939472,
+        "p90_m": 0.9813874867812378,
+        "p95_m": 1.6566636630155263,
+        "probability_net_harm": 0.634396,
+        "probability_gift_harm_gt_10m": 0.003672,
+        "probability_gift_benefit_gt_10m": 8e-05,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    },
+    {
+      "org": "Fair and Just Prosecution",
+      "slug": "fair_and_just_prosecution",
+      "gift_m": 3.0,
+      "gift_year": 2023,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "very low; fiscally sponsored project with no separate budget, Form 990, reserve balance, or regrant schedule",
+      "per_marginal_1m": {
+        "mean_m": -0.5076117366228224,
+        "p05_m": -2.5013032318635737,
+        "p10_m": -1.6875382123045142,
+        "median_m": -0.19674715688898015,
+        "p90_m": 0.24025781069671168,
+        "p95_m": 0.4190766973007117,
+        "probability_net_harm": 0.68566,
+        "probability_harm_gt_10m_per_1m": 8.4e-05,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "broad_discretion_policy": {
+          "name": "Broad charging, sentencing, bail, and prosecutorial-discretion influence",
+          "use_type": "network policy-adoption package",
+          "spend_basis": "FJP buys staff, legal-policy work, prosecutor advice, convening, and defense of reform prosecutors\u2014not direct services.",
+          "causal_basis": "Staff activity leads to adoption probability, exact case mix, defendant benefit, and victimization risk; network capacity is not separately credited.",
+          "source_urls": [
+            "https://fairandjustprosecution.org/about-fjp/frequently-asked-questions/",
+            "https://fairandjustprosecution.org/wp-content/uploads/2018/12/FJP_21Principles_Interactive-w-destinations.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.43654699299725563,
+            "p10": 0.3783230907277335,
+            "median": 0.4364746241870611,
+            "p90": 0.49450309885350446
+          },
+          "impact": {
+            "mean_m": -0.6003005037715878,
+            "p05_m": -2.5877557384260554,
+            "p10_m": -1.775085783658735,
+            "median_m": -0.284176908949774,
+            "p90_m": 0.12404524720388249,
+            "p95_m": 0.305529044265409,
+            "probability_net_harm": 0.80442,
+            "probability_harm_gt_10m_per_1m": 9.2e-05,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "defendant_liberty": {
+              "name": "Defendant liberty, employment, family, and reduced collateral harm",
+              "mean_m": 0.4766020449612954,
+              "p05_m": 0.038626299982557,
+              "p10_m": 0.06293243159095667,
+              "median_m": 0.30502670650216,
+              "p90_m": 1.1060685218736401,
+              "p95_m": 1.5116584409386136,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "crime_victimization": {
+              "name": "Deterrence/incapacitation loss and victimization",
+              "mean_m": -1.0769025487328834,
+              "p05_m": -3.567275830713375,
+              "p10_m": -2.579640359045431,
+              "median_m": -0.6504865617645852,
+              "p90_m": -0.12175769925556444,
+              "p95_m": -0.0718536440556085,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.000492,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "misdemeanor_diversion": {
+          "name": "Low-level nonviolent diversion and nonprosecution influence",
+          "use_type": "network policy-adoption package",
+          "spend_basis": "A narrower portion of FJP's policy portfolio with more favorable causal evidence.",
+          "causal_basis": "One affected marginal low-level case; benefits and any public-safety effect are coupled.",
+          "source_urls": [
+            "https://www.nber.org/papers/w28600"
+          ],
+          "marginal_share": {
+            "mean": 0.2030943176181175,
+            "p10": 0.1516208631319362,
+            "median": 0.20268047765617253,
+            "p90": 0.2545310450266126
+          },
+          "impact": {
+            "mean_m": 0.05918879972856859,
+            "p05_m": 0.00278930772143088,
+            "p10_m": 0.0063186888740127505,
+            "median_m": 0.037852166714456736,
+            "p90_m": 0.13949529867958502,
+            "p95_m": 0.189641995244769,
+            "probability_net_harm": 0.022196,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "defendant_recidivism": {
+              "name": "Reduced contact, collateral harm, and future complaints",
+              "mean_m": 0.06906376515963215,
+              "p05_m": 0.006986651970233707,
+              "p10_m": 0.011006839260752346,
+              "median_m": 0.04672301056235501,
+              "p90_m": 0.15591440543097848,
+              "p95_m": 0.20815275675119171,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "public_safety": {
+              "name": "Residual deterrence or victimization effect",
+              "mean_m": -0.009874965431063566,
+              "p05_m": -0.04932685132370682,
+              "p10_m": -0.033246439937101836,
+              "median_m": -0.004287558590180231,
+              "p90_m": 0.006016635632106513,
+              "p95_m": 0.011457019269113052,
+              "probability_net_harm": 0.713992,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "integrity_accountability": {
+          "name": "Conviction integrity, discovery, and police-accountability influence",
+          "use_type": "network policy-adoption package",
+          "spend_basis": "These safeguards are a distinct, plausibly favorable part of the published principles.",
+          "causal_basis": "Only implemented incremental corrected case/policy equivalents are counted.",
+          "source_urls": [
+            "https://fairandjustprosecution.org/wp-content/uploads/2018/12/FJP_21Principles_Interactive-w-destinations.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.15747868107627305,
+            "p10": 0.11613251694156201,
+            "median": 0.15616414423212047,
+            "p90": 0.20038865026449418
+          },
+          "impact": {
+            "mean_m": 0.03349996742019684,
+            "p05_m": 0.0024199711458501574,
+            "p10_m": 0.00408835036606804,
+            "median_m": 0.020879874043452054,
+            "p90_m": 0.0789611862189709,
+            "p95_m": 0.10806366394103635,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "integrity_value": {
+              "name": "Net value of corrected error or adopted safeguard",
+              "mean_m": 0.03349996742019684,
+              "p05_m": 0.0024199711458501574,
+              "p10_m": 0.00408835036606804,
+              "median_m": 0.020879874043452054,
+              "p90_m": 0.0789611862189709,
+              "p95_m": 0.10806366394103635,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "sponsor_convening_admin": {
+          "name": "Tides fees, delayed expenditure, and unallocated project expense",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Project-level allocation is unavailable; direct services/regrants appear negligible.",
+          "causal_basis": "No final outcome can be assigned from public records; traceable convening and communications effects belong in the three policy packages.",
+          "source_urls": [
+            "https://www.tides.org/what-we-do/fiscal-sponsorship/"
+          ],
+          "marginal_share": {
+            "mean": 0.20288000830835382,
+            "p10": 0.15141122785963282,
+            "median": 0.20242823623259673,
+            "p90": 0.2541837954638419
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": -1.5228352098684672,
+        "p05_m": -7.503909695590721,
+        "p10_m": -5.062614636913542,
+        "median_m": -0.5902414706669405,
+        "p90_m": 0.7207734320901351,
+        "p95_m": 1.257230091902135,
+        "probability_net_harm": 0.68566,
+        "probability_gift_harm_gt_10m": 0.02542,
+        "probability_gift_benefit_gt_10m": 5.6e-05,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    },
+    {
+      "org": "National Housing Law Project",
+      "slug": "nhlp",
+      "gift_m": 3.0,
+      "gift_year": 2023,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for accounting uses; low for initiative-specific marginal staff time and advocacy attribution",
+      "per_marginal_1m": {
+        "mean_m": 0.2562294041529246,
+        "p05_m": -0.3594479333435407,
+        "p10_m": -0.17862876256572827,
+        "median_m": 0.19652961623534554,
+        "p90_m": 0.7866507059129638,
+        "p95_m": 1.0597165420426136,
+        "probability_net_harm": 0.225436,
+        "probability_harm_gt_10m_per_1m": 0.0,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "tenant_legal_rights": {
+          "name": "Tenant legal, eviction, habitability, and rights-enforcement work",
+          "use_type": "legal/policy/technical-assistance package",
+          "spend_basis": "Latest filing is staff-heavy; NHLP provides legal/policy expertise and network support rather than mainly paying individual counsel.",
+          "causal_basis": "Only implemented incremental household/case equivalents count; stability benefits are net of delay/compliance costs.",
+          "source_urls": [
+            "https://www.nhlp.org/wp-content/uploads/2024-Form-990.pdf",
+            "https://www.nhlp.org/wp-content/uploads/NHLP-Year-in-Review-2024.pdf",
+            "https://www.nhlp.org/press-release/tenants-celebrate-court-approval-of-settlement-with-usda-and-landlord-maintaining-protections-and-saving-deeply-affordable-long-term-housing/"
+          ],
+          "marginal_share": {
+            "mean": 0.32785989872949123,
+            "p10": 0.27794660921236464,
+            "median": 0.3275648230615471,
+            "p90": 0.3777700584676135
+          },
+          "impact": {
+            "mean_m": 0.35580211167326764,
+            "p05_m": 0.025681211151222964,
+            "p10_m": 0.0481090040999114,
+            "median_m": 0.23937667886283054,
+            "p90_m": 0.816046901171277,
+            "p95_m": 1.0918098750485716,
+            "probability_net_harm": 0.0115,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "housing_stability": {
+              "name": "Housing stability, health, earnings, and procedural benefit",
+              "mean_m": 0.3997603121713506,
+              "p05_m": 0.04302886218257324,
+              "p10_m": 0.06747199282716859,
+              "median_m": 0.27763308974461454,
+              "p90_m": 0.8916229823950704,
+              "p95_m": 1.1821699896006443,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "delay_compliance": {
+              "name": "Delay of justified possession and compliance resource cost",
+              "mean_m": -0.043958200498083,
+              "p05_m": -0.13837253227861213,
+              "p10_m": -0.1021119579832604,
+              "median_m": -0.028386644054880693,
+              "p90_m": -0.0059589983610240805,
+              "p95_m": -0.003651007406915618,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "preservation_voucher_fair_housing": {
+          "name": "Preservation, vouchers, rural housing, fair housing, and homeowner protection",
+          "use_type": "legal/policy/technical-assistance package",
+          "spend_basis": "A large observed portfolio share, including federal/state program work and a new but still minority grant program.",
+          "causal_basis": "Counts implemented incremental household/program improvements net of public resources and displacement.",
+          "source_urls": [
+            "https://www.nhlp.org/wp-content/uploads/NHLP-Year-in-Review-2024.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.37041129125138184,
+            "p10": 0.317993220950437,
+            "median": 0.3707446622075041,
+            "p90": 0.42179052878242324
+          },
+          "impact": {
+            "mean_m": 0.07326718614626658,
+            "p05_m": -0.00907137854478412,
+            "p10_m": 9.359119026992237e-05,
+            "median_m": 0.04031048029503651,
+            "p90_m": 0.19281583312433967,
+            "p95_m": 0.2718366806390281,
+            "probability_net_harm": 0.098976,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "housing_program_value": {
+              "name": "Net access, preservation, or protection benefit",
+              "mean_m": 0.10552259097431284,
+              "p05_m": 0.007796118582370745,
+              "p10_m": 0.012977712700309684,
+              "median_m": 0.06662171772605588,
+              "p90_m": 0.2482960905804797,
+              "p95_m": 0.33782497560622715,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "public_opportunity_cost": {
+              "name": "Public/subsidy opportunity cost not already netted",
+              "mean_m": -0.03225540482804626,
+              "p05_m": -0.10793759954104712,
+              "p10_m": -0.07798104216282557,
+              "median_m": -0.01922102934024994,
+              "p90_m": -0.003435173752224114,
+              "p95_m": -0.0019961840943467806,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "rent_regulation": {
+          "name": "Strict rent-regulation and related tenant-policy advocacy",
+          "use_type": "coupled housing-policy package",
+          "spend_basis": "Rent regulation is real but a minority of NHLP's observed broader legal and preservation portfolio.",
+          "causal_basis": "Incumbent stability and supply/outsider effects share one affected-tenant-year scale.",
+          "source_urls": [
+            "https://www.nhlp.org/initiatives/the-national-tenants-bill-of-rights/",
+            "https://www.aeaweb.org/articles?id=10.1257/aer.20181289"
+          ],
+          "marginal_share": {
+            "mean": 0.13103224647851675,
+            "p10": 0.09244752294930964,
+            "median": 0.129366023776462,
+            "p90": 0.17190025585948582
+          },
+          "impact": {
+            "mean_m": -0.1728398936666096,
+            "p05_m": -0.6402173901481885,
+            "p10_m": -0.45162872007802624,
+            "median_m": -0.09419699651391657,
+            "p90_m": -0.0020092978410592042,
+            "p95_m": 0.01889374404986224,
+            "probability_net_harm": 0.909816,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "incumbent_stability": {
+              "name": "Incumbent stability and displacement-insurance value",
+              "mean_m": 0.12845039990776758,
+              "p05_m": 0.010099631638752627,
+              "p10_m": 0.016431213609058644,
+              "median_m": 0.08053915100804365,
+              "p90_m": 0.30084901511995,
+              "p95_m": 0.41103248217270455,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "supply_misallocation": {
+              "name": "Supply, conversion, maintenance, mobility, and outsider cost",
+              "mean_m": -0.2628262116206876,
+              "p05_m": -0.8391223317239469,
+              "p10_m": -0.618470638829695,
+              "median_m": -0.16538687947177394,
+              "p90_m": -0.03285518998498772,
+              "p95_m": -0.019875008682903705,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "administration": {
+              "name": "Administrative and compliance cost",
+              "mean_m": -0.03846408195368959,
+              "p05_m": -0.12828988787271323,
+              "p10_m": -0.09222372772026634,
+              "median_m": -0.022819023714210525,
+              "p90_m": -0.004130761781214177,
+              "p95_m": -0.0023799458638794502,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "network_admin_retention": {
+          "name": "Housing Justice Network, publications, administration, and retained funds",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Conferences/publications and overhead are material; unrestricted assets declined despite growth in restricted assets.",
+          "causal_basis": "No separate network-capacity benefit beyond the policies above.",
+          "source_urls": [
+            "https://www.nhlp.org/wp-content/uploads/2024-Form-990.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.17069656354061016,
+            "p10": 0.13358073687350625,
+            "median": 0.17008005017332328,
+            "p90": 0.20823682714250924
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": 0.7686882124587737,
+        "p05_m": -1.078343800030622,
+        "p10_m": -0.5358862876971847,
+        "median_m": 0.5895888487060367,
+        "p90_m": 2.3599521177388914,
+        "p95_m": 3.179149626127841,
+        "probability_net_harm": 0.225436,
+        "probability_gift_harm_gt_10m": 4e-06,
+        "probability_gift_benefit_gt_10m": 0.00012,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    },
+    {
+      "org": "Initiate Justice",
+      "slug": "initiate_justice",
+      "gift_m": 2.0,
+      "gift_year": 2024,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate to high for accounting and near-term reserve use; low for bill-specific marginal staff time and policy attribution",
+      "per_marginal_1m": {
+        "mean_m": 0.042349820954968274,
+        "p05_m": -0.47981832326243773,
+        "p10_m": -0.2782574364239544,
+        "median_m": 0.05496425741516914,
+        "p90_m": 0.3587010496012223,
+        "p95_m": 0.49722650648414574,
+        "probability_net_harm": 0.358452,
+        "probability_harm_gt_10m_per_1m": 0.0,
+        "probability_benefit_gt_10m_per_1m": 0.0
+      },
+      "marginal_uses": {
+        "rights_procedure_advocacy": {
+          "name": "Rights, conditions, language, restitution, and procedural advocacy",
+          "use_type": "coupled policy/organizing package",
+          "spend_basis": "Observed 2024 work and spending is staff-led policy/organizing, not direct cash assistance.",
+          "causal_basis": "Only implemented incremental affected-person equivalents count; organizing outputs are not endpoints.",
+          "source_urls": [
+            "https://initiatejustice.org/wp-content/uploads/2026/01/Initiate-Justice-2024-Audited-Financial-Statements.pdf",
+            "https://initiatejustice.org/policy-advocacy/"
+          ],
+          "marginal_share": {
+            "mean": 0.25271488415736315,
+            "p10": 0.20016401260166103,
+            "median": 0.25161094741389056,
+            "p90": 0.30637401537690145
+          },
+          "impact": {
+            "mean_m": 0.07457908656136504,
+            "p05_m": -0.020599788905496,
+            "p10_m": -0.006109448674080703,
+            "median_m": 0.04158545281588053,
+            "p90_m": 0.2014305651424015,
+            "p95_m": 0.2828959684195146,
+            "probability_net_harm": 0.142444,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "rights_value": {
+              "name": "Net rights, health, earnings, and procedural value",
+              "mean_m": 0.07457908656136504,
+              "p05_m": -0.020599788905496,
+              "p10_m": -0.006109448674080703,
+              "median_m": 0.04158545281588053,
+              "p90_m": 0.2014305651424015,
+              "p95_m": 0.2828959684195146,
+              "probability_net_harm": 0.142444,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "resentencing_decarceration": {
+          "name": "Resentencing, sentence reduction, and broader decarceration advocacy",
+          "use_type": "coupled policy package",
+          "spend_basis": "A substantive agenda component; public 2024 wins were more procedural, while later work targets older long-incarcerated people.",
+          "causal_basis": "Custody-year benefits and crime risk are coupled; the harm distribution is narrower for age-targeted relief but remains material.",
+          "source_urls": [
+            "https://initiatejustice.org/policy-advocacy/",
+            "https://initiatejustice.org/policy-advocacy/ab-247/"
+          ],
+          "marginal_share": {
+            "mean": 0.20065026657643006,
+            "p10": 0.14912717747484117,
+            "median": 0.19996300034009334,
+            "p90": 0.2524938169667855
+          },
+          "impact": {
+            "mean_m": -0.03751012951588255,
+            "p05_m": -0.5449695237998506,
+            "p10_m": -0.33921117154691605,
+            "median_m": -0.003670437354896908,
+            "p90_m": 0.22649589909415624,
+            "p95_m": 0.35911449417524116,
+            "probability_net_harm": 0.51608,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "liberty_family": {
+              "name": "Liberty, health, family, and earnings value",
+              "mean_m": 0.1739767802025273,
+              "p05_m": 0.016622199122496104,
+              "p10_m": 0.02642696847844777,
+              "median_m": 0.1167012509375702,
+              "p90_m": 0.39605548013134506,
+              "p95_m": 0.5299182561633484,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "public_safety": {
+              "name": "Lost incapacitation and deterrence",
+              "mean_m": -0.332742598123463,
+              "p05_m": -1.1400663271070102,
+              "p10_m": -0.811209285332403,
+              "median_m": -0.19084170532234304,
+              "p90_m": -0.03298507952991646,
+              "p95_m": -0.01897675150557677,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "resource_savings": {
+              "name": "Real prison-resource savings",
+              "mean_m": 0.1212556884050532,
+              "p05_m": 0.009154168455183397,
+              "p10_m": 0.01521395492711988,
+              "median_m": 0.07689935057740045,
+              "p90_m": 0.28322703967750273,
+              "p95_m": 0.3862594276361608,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "leadership_inside_organizing": {
+          "name": "Leadership training, member communication, and inside/outside organizing",
+          "use_type": "intermediate advocacy capacity",
+          "spend_basis": "A real program output, but not a final welfare outcome; cash stipends and grants were about 1.3% of 2024 expense.",
+          "causal_basis": "Centered near zero to avoid crediting advocacy capacity twice.",
+          "source_urls": [
+            "https://initiatejustice.org/wp-content/uploads/2026/01/Initiate-Justice-2024-Audited-Financial-Statements.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.08768171528016881,
+            "p10": 0.05997138540863287,
+            "median": 0.08601875820432386,
+            "p90": 0.11766265938077894
+          },
+          "impact": {
+            "mean_m": 0.0052808639094857725,
+            "p05_m": -0.002360356347968081,
+            "p10_m": -0.0011465239275615534,
+            "median_m": 0.003179045848521314,
+            "p90_m": 0.01465730840998687,
+            "p95_m": 0.019961311639432447,
+            "probability_net_harm": 0.1981,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "direct_participant_value": {
+              "name": "Direct participant skill, connection, and agency value excluding policy effects",
+              "mean_m": 0.0052808639094857725,
+              "p05_m": -0.002360356347968081,
+              "p10_m": -0.0011465239275615534,
+              "median_m": 0.003179045848521314,
+              "p90_m": 0.01465730840998687,
+              "p95_m": 0.019961311639432447,
+              "probability_net_harm": 0.1981,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "reserve_admin_affiliate": {
+          "name": "Reserve growth, administration, and possible affiliated advocacy fungibility",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 had a $1.51m surplus, about $3.0m cash/CDs, and $2.74m unrestricted net assets; one funder supplied about 66% of revenue.",
+          "causal_basis": "Near-term retained funds have no independent effect; eventual policy uses are represented above.",
+          "source_urls": [
+            "https://initiatejustice.org/wp-content/uploads/2026/01/Initiate-Justice-2024-Audited-Financial-Statements.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.458953133986038,
+            "p10": 0.39470800384430405,
+            "median": 0.45949951120570665,
+            "p90": 0.5219717031938456
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": 0.08469964190993655,
+        "p05_m": -0.9596366465248755,
+        "p10_m": -0.5565148728479088,
+        "median_m": 0.10992851483033828,
+        "p90_m": 0.7174020992024446,
+        "p95_m": 0.9944530129682915,
+        "probability_net_harm": 0.358452,
+        "probability_gift_harm_gt_10m": 0.0,
+        "probability_gift_benefit_gt_10m": 0.0,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    },
+    {
+      "org": "Campaign for Southern Equality",
+      "slug": "campaign_southern_equality",
+      "gift_m": 1.0,
+      "gift_year": 2022,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for financial uses; very low for TYEP treatment conversion, treatment mix, and health outcomes",
+      "per_marginal_1m": {
+        "mean_m": -0.7837682171702243,
+        "p05_m": -9.704549944750637,
+        "p10_m": -6.908710900444213,
+        "median_m": -0.40703494177475774,
+        "p90_m": 4.836593901674315,
+        "p95_m": 7.055116533176979,
+        "probability_net_harm": 0.549104,
+        "probability_harm_gt_10m_per_1m": 0.0465,
+        "probability_benefit_gt_10m_per_1m": 0.020056
+      },
+      "marginal_uses": {
+        "tyep_medical_access": {
+          "name": "TYEP travel cash plus navigation that changes treatment access or continuity",
+          "use_type": "direct access-enabling package",
+          "spend_basis": "TYEP's concrete product is renewable $500 travel support and provider navigation; cash and navigation are combined to prevent double counting.",
+          "causal_basis": "One unit is an additional completed treatment course/continuation caused by support, after visit completion and counterfactual-access discounts.",
+          "source_urls": [
+            "https://southernequality.org/tyep/",
+            "https://southernequality.org/tyep-inthenews/",
+            "https://adc.bmj.com/content/109/Suppl_2/s48",
+            "https://adc.bmj.com/content/110/6/429"
+          ],
+          "marginal_share": {
+            "mean": 0.4378049008972203,
+            "p10": 0.3809314778812643,
+            "median": 0.4383373814152419,
+            "p90": 0.4936159966303999
+          },
+          "impact": {
+            "mean_m": -0.8567020190537645,
+            "p05_m": -9.780174075206693,
+            "p10_m": -6.973702477913226,
+            "median_m": -0.48161098105164435,
+            "p90_m": 4.7616438012571445,
+            "p95_m": 6.9769290104545165,
+            "probability_net_harm": 0.558424,
+            "probability_harm_gt_10m_per_1m": 0.04742,
+            "probability_benefit_gt_10m_per_1m": 0.01958
+          },
+          "components": {
+            "desired_treatment_benefit": {
+              "name": "Desired physical and psychological treatment benefit",
+              "mean_m": 5.040724414238761,
+              "p05_m": 0.7465153314332508,
+              "p10_m": 1.1133117125016878,
+              "median_m": 3.869782450295569,
+              "p90_m": 10.556676701283767,
+              "p95_m": 13.307306363569246,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.114664
+            },
+            "treatment_harm_error": {
+              "name": "Fertility, sexual, bone, regret, diagnostic-error, and other treatment harm",
+              "mean_m": -6.112949744774868,
+              "p05_m": -16.46464503149417,
+              "p10_m": -12.983698812061231,
+              "median_m": -4.634589195480573,
+              "p90_m": -1.274225943127359,
+              "p95_m": -0.8500029703306913,
+              "probability_net_harm": 1.0,
+              "probability_harm_gt_10m_per_1m": 0.177816,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "nonmedical_logistics": {
+              "name": "Nonmedical travel, information, and family logistics benefit inseparable from the visit",
+              "mean_m": 0.21552331148234316,
+              "p05_m": 0.03387689837889625,
+              "p10_m": 0.05022840272990226,
+              "median_m": 0.16779995105593365,
+              "p90_m": 0.44517045063684174,
+              "p95_m": 0.5631897338894408,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "legal_civil_rights": {
+          "name": "Legal, policy, civil-rights, safety, and community regrant work",
+          "use_type": "mixed legal/advocacy package",
+          "spend_basis": "The 2024 filing identifies substantial Legal Equality Project and lobbying expense; this is not generic direct aid.",
+          "causal_basis": "Centered modestly positive with a negative tail; exact cases and policy effects remain unidentified.",
+          "source_urls": [
+            "https://southernequality.org/wp-content/uploads/2025/10/CSE-2024-Final-Form-990-for-Public-Inspection.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.2793785211718429,
+            "p10": 0.23009711877007755,
+            "median": 0.2787761867913032,
+            "p90": 0.32899572335171
+          },
+          "impact": {
+            "mean_m": 0.0729266735440363,
+            "p05_m": -0.03933325335579092,
+            "p10_m": -0.015716091877737773,
+            "median_m": 0.04374031715696902,
+            "p90_m": 0.20423600452881577,
+            "p95_m": 0.2840263915734577,
+            "probability_net_harm": 0.175716,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "rights_safety": {
+              "name": "Rights, safety, access, and legal benefit",
+              "mean_m": 0.10694068079346902,
+              "p05_m": 0.009148535588089493,
+              "p10_m": 0.014753660284915631,
+              "median_m": 0.06967640260467421,
+              "p90_m": 0.24728486843970446,
+              "p95_m": 0.33383427123725157,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            },
+            "policy_case_harm": {
+              "name": "Adverse policy, litigation, or implementation effect",
+              "mean_m": -0.03401400724943272,
+              "p05_m": -0.14262647187838376,
+              "p10_m": -0.10131166298112618,
+              "median_m": -0.017995791119577602,
+              "p90_m": 0.011067136984305642,
+              "p95_m": 0.021787761207921218,
+              "probability_net_harm": 0.767848,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "other_nonmedical_programs": {
+          "name": "Other nonmedical school, research, organizing, and community programs",
+          "use_type": "unresolved program portfolio",
+          "spend_basis": "A minority reported activity without a common final outcome.",
+          "causal_basis": "Centered at zero rather than receiving a generic wellbeing premium.",
+          "source_urls": [
+            "https://southernequality.org/about/financials/"
+          ],
+          "marginal_share": {
+            "mean": 0.12021413436708427,
+            "p10": 0.08299235045973757,
+            "median": 0.11973209849342806,
+            "p90": 0.15766887750579625
+          },
+          "impact": {
+            "mean_m": 7.128339503897651e-06,
+            "p05_m": -0.013207855900817286,
+            "p10_m": -0.008543791866074906,
+            "median_m": -6.398422085507155e-07,
+            "p90_m": 0.008569931905760341,
+            "p95_m": 0.013335732785146066,
+            "probability_net_harm": 0.500076,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unresolved_value": {
+              "name": "Unresolved implemented-program value",
+              "mean_m": 7.128339503897651e-06,
+              "p05_m": -0.013207855900817286,
+              "p10_m": -0.008543791866074906,
+              "median_m": -6.398422085507155e-07,
+              "p90_m": 0.008569931905760341,
+              "p95_m": 0.013335732785146066,
+              "probability_net_harm": 0.500076,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        },
+        "admin_fundraising_retention": {
+          "name": "Administration, fundraising, and retained unrestricted runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 functional expense was about 21% management/fundraising and unrestricted assets were about $2.86m, roughly 14 months of expense.",
+          "causal_basis": "No independent endpoint credit.",
+          "source_urls": [
+            "https://southernequality.org/wp-content/uploads/2025/10/CSE-2024-Final-Form-990-for-Public-Inspection.pdf"
+          ],
+          "marginal_share": {
+            "mean": 0.16260244356385248,
+            "p10": 0.12653534231659383,
+            "median": 0.1605656594073911,
+            "p90": 0.2015141866548311
+          },
+          "impact": {
+            "mean_m": 0.0,
+            "p05_m": 0.0,
+            "p10_m": 0.0,
+            "median_m": 0.0,
+            "p90_m": 0.0,
+            "p95_m": 0.0,
+            "probability_net_harm": 0.0,
+            "probability_harm_gt_10m_per_1m": 0.0,
+            "probability_benefit_gt_10m_per_1m": 0.0
+          },
+          "components": {
+            "unattributed": {
+              "name": "Unattributed direct welfare effect",
+              "mean_m": 0.0,
+              "p05_m": 0.0,
+              "p10_m": 0.0,
+              "median_m": 0.0,
+              "p90_m": 0.0,
+              "p95_m": 0.0,
+              "probability_net_harm": 0.0,
+              "probability_harm_gt_10m_per_1m": 0.0,
+              "probability_benefit_gt_10m_per_1m": 0.0
+            }
+          }
+        }
+      },
+      "linear_gift_scale_diagnostic": {
+        "mean_m": -0.7837682171702243,
+        "p05_m": -9.704549944750637,
+        "p10_m": -6.908710900444213,
+        "median_m": -0.40703494177475774,
+        "p90_m": 4.836593901674315,
+        "p95_m": 7.055116533176979,
+        "probability_net_harm": 0.549104,
+        "probability_gift_harm_gt_10m": 0.0465,
+        "probability_gift_benefit_gt_10m": 0.020056,
+        "warning": "Mechanical scaling only; not a claim that returns are linear or that the gift funded these uses."
+      }
+    }
+  ]
+}

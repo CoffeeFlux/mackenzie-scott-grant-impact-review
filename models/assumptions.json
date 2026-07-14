@@ -1,0 +1,757 @@
+{
+  "sign_convention": "positive=benefit; negative=harm",
+  "unit": "millions of 2024 USD welfare-equivalent per marginal unrestricted $1m",
+  "estimand_horizon": "approximately five years of identifiable impact; identified multi-year consequences are present-valued",
+  "notes": [
+    "Marginal-use weights are uncertain relative weights and are normalized to sum to one in every draw. They are not reported accounting shares unless the spend basis says otherwise.",
+    "Each use equals normalized marginal share x funding additionality x implemented outcome units x the SUM of all net-value components.",
+    "Benefits and harms of one policy package share the same additionality and scale draw. Hoped-for replacement services are not independent offsets.",
+    "Funding additionality includes only donor displacement and the organization's causal share of coalition or field activity. Policy adoption, implementation, timing, persistence, and affected scale belong in units_per_relevant_m.",
+    "Zero-valued administration/reserve uses are unattributed residuals within an approximately five-year identifiable-impact horizon. They do not imply zero lifetime value.",
+    "Triangular arrays are subjective [low, mode, high] priors constrained by the cited evidence, not fitted organization-level effects. Tail probabilities are conditional on this model and are not objective odds."
+  ],
+  "organizations": [
+    {
+      "org": "Critical Resistance",
+      "slug": "critical_resistance",
+      "gift_m": 1.0,
+      "gift_year": 2024,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "low; latest filing identifies an operating organization with no reported regrant schedule, while public materials identify campaigns but not staff time",
+      "marginal_uses": [
+        {
+          "id": "prison_abolition_campaigns",
+          "name": "Prison-closure, sentence-reduction, and abolition campaigns",
+          "use_type": "coupled advocacy package",
+          "spend_basis": "CR is an operating advocacy organization; its campaign materials emphasize California prison closures, legislative/media strategy, and political education.",
+          "causal_basis": "One implemented incremental custody-year averted carries liberty/resource benefits and incapacitation/deterrence risk together.",
+          "source_urls": ["https://criticalresistance.org/wp-content/uploads/2024/03/CR-2023-Annual-Report-Digital.pdf", "https://criticalresistance.org/wp-content/uploads/2024/12/2024-Year-End-Appeal-web-2.pdf"],
+          "marginal_share_weight": [0.25, 0.4, 0.55],
+          "funding_additionality": [0.005, 0.04, 0.18],
+          "units_per_relevant_m": [0, 100, 800],
+          "net_value_components": [
+            {"id": "liberty_family", "name": "Liberty, health, family, and earnings value", "net_value_per_unit_m": [0.02, 0.06, 0.15]},
+            {"id": "public_safety", "name": "Lost incapacitation and deterrence", "net_value_per_unit_m": [-0.6, -0.08, 0]},
+            {"id": "resource_savings", "name": "Real prison-resource savings", "net_value_per_unit_m": [0, 0.04, 0.12]}
+          ]
+        },
+        {
+          "id": "police_abolition_campaigns",
+          "name": "Police abolition and divestment campaigns",
+          "use_type": "coupled advocacy package",
+          "spend_basis": "Abolition is explicitly defined to include eliminating policing and surveillance; local work has included Defund OPD.",
+          "causal_basis": "One effective serious-crime officer-year removed includes lost crime control, avoided enforcement harms, and only actually implemented replacement value.",
+          "source_urls": ["https://criticalresistance.org/mission-vision/not-so-common-language/", "https://www.aeaweb.org/articles?id=10.1257/aeri.20200792", "https://www.princeton.edu/~smello/papers/cops.pdf"],
+          "marginal_share_weight": [0.12, 0.25, 0.4],
+          "funding_additionality": [0.005, 0.03, 0.15],
+          "units_per_relevant_m": [0, 12, 180],
+          "net_value_components": [
+            {"id": "crime_response_loss", "name": "Lost deterrence, presence, response, and investigation", "net_value_per_unit_m": [-1.5, -0.45, -0.15]},
+            {"id": "enforcement_harm_avoided", "name": "Avoided low-value enforcement and coercion", "net_value_per_unit_m": [0, 0.05, 0.25]},
+            {"id": "replacement_services", "name": "Net value of replacements actually operational at the time of reduction", "net_value_per_unit_m": [-0.15, 0, 0.3]}
+          ]
+        },
+        {
+          "id": "prisoner_communications",
+          "name": "Prisoner correspondence, newspaper, information, and solidarity",
+          "use_type": "direct information/support",
+          "spend_basis": "Public reports describe correspondence and information work, but not cash aid or service-equivalent beneficiary counts.",
+          "causal_basis": "Per-person value is kept modest and can be zero; organizing effects are not credited again.",
+          "source_urls": ["https://criticalresistance.org/wp-content/uploads/2024/03/CR-2023-Annual-Report-Digital.pdf"],
+          "marginal_share_weight": [0.12, 0.2, 0.3],
+          "funding_additionality": [0.25, 0.55, 0.85],
+          "units_per_relevant_m": [300, 1200, 4000],
+          "net_value_components": [
+            {"id": "information_connection", "name": "Information, connection, and conditions support", "net_value_per_unit_m": [0, 0.0002, 0.0015]}
+          ]
+        },
+        {
+          "id": "retention_admin",
+          "name": "Administration, fundraising, and retained runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Latest filing shows about $3.5m net assets against roughly $1.43m annual expense, so marginal funding may extend runway.",
+          "causal_basis": "No independent value; eventual program effects are represented in the other uses.",
+          "source_urls": ["https://projects.propublica.org/nonprofits/organizations/204412916"],
+          "marginal_share_weight": [0.08, 0.15, 0.3],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Movement for Black Lives",
+      "slug": "m4bl",
+      "gift_m": null,
+      "gift_year": 2020,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "very low; 2024 is dominated by a fiscal-sponsor transition and retained assets, while consolidated project-level historical spending is unavailable",
+      "marginal_uses": [
+        {
+          "id": "police_divest_invest",
+          "name": "Police divestment and proposed public-budget reinvestment",
+          "use_type": "single coupled policy package",
+          "spend_basis": "M4BL describes investment as government reallocation, not direct donor-funded delivery; organizing, narrative, and member support advance that policy package.",
+          "causal_basis": "Police loss and replacement value occur on the same policy-success draw; replacements receive value only if funded, additional, effective, and timely.",
+          "source_urls": ["https://m4bl.org/policy-platforms/invest-divest/", "https://m4bl.org/policy-platforms/defund-the-police/", "https://www.aeaweb.org/articles?id=10.1257/aeri.20200792"],
+          "marginal_share_weight": [0.25, 0.45, 0.65],
+          "funding_additionality": [0.005, 0.03, 0.15],
+          "units_per_relevant_m": [0, 20, 300],
+          "net_value_components": [
+            {"id": "crime_response_loss", "name": "Lost effective serious-crime police capacity", "net_value_per_unit_m": [-1.5, -0.45, -0.15]},
+            {"id": "enforcement_harm_avoided", "name": "Avoided low-value enforcement and coercion", "net_value_per_unit_m": [0, 0.05, 0.25]},
+            {"id": "implemented_reinvestment", "name": "Net value of additional services actually implemented before or with the cut", "net_value_per_unit_m": [-0.15, 0, 0.3]}
+          ]
+        },
+        {
+          "id": "decriminalization_decarceration",
+          "name": "Decriminalization and incarceration-reduction advocacy",
+          "use_type": "coupled advocacy package",
+          "spend_basis": "This is a major platform component; member grants and movement infrastructure are treated as inputs to the agenda, not benefits themselves.",
+          "causal_basis": "Per custody/contact-year values include liberty and resource gains plus public-safety losses.",
+          "source_urls": ["https://m4bl.org/policy-platforms/"],
+          "marginal_share_weight": [0.08, 0.15, 0.3],
+          "funding_additionality": [0.005, 0.03, 0.15],
+          "units_per_relevant_m": [0, 80, 800],
+          "net_value_components": [
+            {"id": "liberty_contact", "name": "Liberty, family, earnings, and reduced system-contact benefit", "net_value_per_unit_m": [0.01, 0.05, 0.15]},
+            {"id": "public_safety", "name": "Lost incapacitation, deterrence, or enforceability", "net_value_per_unit_m": [-0.5, -0.06, 0]},
+            {"id": "resource_savings", "name": "Real justice-system resource savings", "net_value_per_unit_m": [0, 0.03, 0.1]}
+          ]
+        },
+        {
+          "id": "other_movement_policy",
+          "name": "Other policy, narrative, member-capacity, and regrant activity",
+          "use_type": "unresolved advocacy portfolio",
+          "spend_basis": "The platform is broad, but no evidence supports treating the donor dollar as direct health, education, housing, or employment delivery.",
+          "causal_basis": "Centered at zero pending an identified policy, implementation, and counterfactual; organizational activity is not an endpoint.",
+          "source_urls": ["https://m4bl.org/policy-platforms/"],
+          "marginal_share_weight": [0.05, 0.1, 0.25],
+          "funding_additionality": [0.02, 0.1, 0.35],
+          "units_per_relevant_m": [0, 1, 5],
+          "net_value_components": [{"id": "unresolved_policy_value", "name": "Unresolved implemented-policy value", "net_value_per_unit_m": [-0.5, 0, 0.5]}]
+        },
+        {
+          "id": "transition_reserve_admin",
+          "name": "Transition, administration, and retained organizational runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "The new entity reported $15.9m revenue, $2.76m expense, and $13.1m net assets in 2024; most revenue came from its former fiscal sponsor.",
+          "causal_basis": "No immediate independent benefit; eventual agenda effects belong in the policy packages.",
+          "source_urls": ["https://projects.propublica.org/nonprofits/organizations/884261393"],
+          "marginal_share_weight": [0.15, 0.3, 0.55],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Community Justice Exchange / National Bail Fund Network",
+      "slug": "cje_nbfn",
+      "gift_m": null,
+      "gift_year": 2022,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "very low; CJE is fiscally sponsored and separates restricted bail appeals from unrestricted support, without a public project budget",
+      "marginal_uses": [
+        {
+          "id": "abolition_network_campaigns",
+          "name": "Network stewardship, technical assistance, and campaigns against bail/detention",
+          "use_type": "coupled advocacy/network package",
+          "spend_basis": "Unrestricted CJE gifts principally support network and abolition infrastructure; the network rejects detention and coercive alternatives, and direct bail has separate donation routes.",
+          "causal_basis": "Network capacity receives the sign of the release/detention policies it scales; it is not a separate positive outcome.",
+          "source_urls": ["https://www.communityjusticeexchange.org/en/donate", "https://www.communityjusticeexchange.org/en/issues", "https://www.communityjusticeexchange.org/en/national-bail-fund-network"],
+          "marginal_share_weight": [0.55, 0.7, 0.85],
+          "funding_additionality": [0.005, 0.035, 0.16],
+          "units_per_relevant_m": [0, 250, 2500],
+          "net_value_components": [
+            {"id": "liberty_plea_employment", "name": "Liberty, plea, employment, and family benefit", "net_value_per_unit_m": [0.003, 0.012, 0.04]},
+            {"id": "crime_victim", "name": "Appearance, offending, and victimization effect under heterogeneous eligibility", "net_value_per_unit_m": [-0.1, -0.005, 0.01]}
+          ]
+        },
+        {
+          "id": "direct_bail_bond",
+          "name": "Direct or regranted bail and immigration-bond release",
+          "use_type": "direct release",
+          "spend_basis": "Possible for NBFN-linked gifts but not a safe default for unrestricted CJE support; public materials show distinct restricted funds.",
+          "causal_basis": "One additional release; no assumption of standardized risk screening or follow-up.",
+          "source_urls": ["https://www.communityjusticeexchange.org/en/donate", "https://www.communityjusticeexchange.org/en/nbfn-directory", "https://www.communityjusticeexchange.org/nbfn-bondreferral-intake"],
+          "marginal_share_weight": [0, 0.1, 0.25],
+          "funding_additionality": [0.2, 0.55, 0.9],
+          "units_per_relevant_m": [80, 300, 800],
+          "net_value_components": [
+            {"id": "liberty_plea_employment", "name": "Liberty, plea, employment, and family benefit", "net_value_per_unit_m": [0.003, 0.012, 0.04]},
+            {"id": "crime_appearance", "name": "Appearance, offending, and victimization effect", "net_value_per_unit_m": [-0.06, 0, 0.01]}
+          ]
+        },
+        {
+          "id": "sponsorship_admin_reserve",
+          "name": "Fiscal sponsorship, administration, and delayed expenditure",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Tides sponsorship fees and project-level reserve timing are not separately disclosed.",
+          "causal_basis": "No independent value beyond the agenda packages.",
+          "source_urls": ["https://www.tides.org/what-we-do/fiscal-sponsorship/"],
+          "marginal_share_weight": [0.08, 0.2, 0.35],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Right to the City Alliance",
+      "slug": "right_to_the_city",
+      "gift_m": 6.0,
+      "gift_year": 2023,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "low to moderate for accounting uses; low for campaign-specific marginal allocation",
+      "marginal_uses": [
+        {
+          "id": "rent_tenant_power_bundle",
+          "name": "Rent caps, just cause, tenant power, and related regulatory campaigns",
+          "use_type": "coupled housing-policy package",
+          "spend_basis": "RTTC mainly funds staff, local organizing grants, contractors, and convening; it does not itself construct material housing. Public strategy bundles stabilization and tenant power.",
+          "causal_basis": "Incumbent stability and eviction insurance are counted with supply, maintenance, mobility, and outsider costs on the same affected-unit scale.",
+          "source_urls": ["https://www.righttothecity.org/resources/hfa-translocal-tracks", "https://www.aeaweb.org/articles?id=10.1257/aer.20181289"],
+          "marginal_share_weight": [0.3, 0.45, 0.6],
+          "funding_additionality": [0.005, 0.03, 0.15],
+          "units_per_relevant_m": [0, 3000, 30000],
+          "net_value_components": [
+            {"id": "incumbent_stability", "name": "Incumbent stability, displacement, and eviction-insurance value", "net_value_per_unit_m": [0.001, 0.004, 0.015]},
+            {"id": "supply_misallocation", "name": "Supply, conversion, misallocation, maintenance, and outsider costs", "net_value_per_unit_m": [-0.03, -0.01, -0.001]},
+            {"id": "administrative_cost", "name": "Administrative and compliance resource cost", "net_value_per_unit_m": [-0.005, -0.001, 0]}
+          ]
+        },
+        {
+          "id": "tenant_protection_organizing",
+          "name": "Tenant organizing, code enforcement, just-cause implementation, and defense support",
+          "use_type": "mixed direct/advocacy package",
+          "spend_basis": "Local general-support grants and central organizing are real; direct legal representation is not shown as RTTC's dominant delivered product.",
+          "causal_basis": "Household benefit includes stability and enforcement, net of delay or supply/compliance effects.",
+          "source_urls": ["https://www.righttothecity.org/homes-for-all"],
+          "marginal_share_weight": [0.1, 0.2, 0.3],
+          "funding_additionality": [0.02, 0.12, 0.4],
+          "units_per_relevant_m": [0, 100, 1000],
+          "net_value_components": [
+            {"id": "housing_stability", "name": "Housing stability and rights-enforcement benefit", "net_value_per_unit_m": [0, 0.01, 0.05]},
+            {"id": "delay_supply_cost", "name": "Delay of justified possession and marginal supply/compliance cost", "net_value_per_unit_m": [-0.01, -0.001, 0]}
+          ]
+        },
+        {
+          "id": "social_housing_preservation",
+          "name": "Social/public housing, land-trust, and preservation advocacy",
+          "use_type": "housing-policy advocacy package",
+          "spend_basis": "RTTC advocates and organizes for public/CLT housing; it should not be credited as though the donor dollar builds units.",
+          "causal_basis": "Only implemented incremental homes preserved/created count, net of subsidy and displaced public spending.",
+          "source_urls": ["https://www.righttothecity.org/resources/hfa-translocal-tracks"],
+          "marginal_share_weight": [0.1, 0.18, 0.3],
+          "funding_additionality": [0.005, 0.04, 0.18],
+          "units_per_relevant_m": [0, 20, 300],
+          "net_value_components": [
+            {"id": "incremental_housing", "name": "Net access and stability from incremental units", "net_value_per_unit_m": [0, 0.006, 0.025]},
+            {"id": "public_opportunity_cost", "name": "Subsidy and displaced-public-spending cost not already netted", "net_value_per_unit_m": [-0.015, -0.003, 0]}
+          ]
+        },
+        {
+          "id": "convening_admin_retention",
+          "name": "Administration, fundraising, retained assets, and untraced convening expense",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 expenses included substantial compensation, conferences, contractors, travel, and roughly 20% management/fundraising; unrestricted assets were $17.27m.",
+          "causal_basis": "No final outcome can be assigned from public records; any traceable convening effect belongs in the three identified policy packages.",
+          "source_urls": ["https://pdf.guidestar.org/PDF_Images/2024/943/462/2024-943462187-202512939349300956-9.pdf"],
+          "marginal_share_weight": [0.1, 0.17, 0.27],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Communities Transforming Policing Fund",
+      "slug": "ctpf",
+      "gift_m": null,
+      "gift_year": 2021,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for fund-level regranting; low for grantee causal allocation and outcomes",
+      "marginal_uses": [
+        {
+          "id": "police_transformation_regrants",
+          "name": "Regrants for police divestment, accountability, decriminalization, and organizing",
+          "use_type": "coupled regranted advocacy package",
+          "spend_basis": "CTPF is mainly a regrantor, but Borealis reports that most partners focus on organizing/advocacy rather than service delivery.",
+          "causal_basis": "Accountability, capacity reduction, avoided enforcement, and any implemented substitute are valued as one campaign outcome.",
+          "source_urls": ["https://borealisphilanthropy.org/about-us/2024-annual-report/", "https://borealisphilanthropy.org/news-and-views/the-communities-transforming-policing-fund-grants-4-2-million-to-37-grassroots-organizations-through-participatory-grantmaking-process/", "https://borealisphilanthropy.org/news-and-views/borealis-philanthropys-communities-transforming-policing-fund-mobilizes-4-45-million-to-48-grassroots-organizations-reimagining-community-safety-through-participatory-grantmaking-process/"],
+          "marginal_share_weight": [0.55, 0.7, 0.82],
+          "funding_additionality": [0.01, 0.07, 0.28],
+          "units_per_relevant_m": [0, 10, 150],
+          "net_value_components": [
+            {"id": "crime_response_loss", "name": "Lost effective serious-crime police capacity", "net_value_per_unit_m": [-1.5, -0.45, -0.15]},
+            {"id": "enforcement_harm_avoided", "name": "Avoided low-value enforcement and coercion", "net_value_per_unit_m": [0, 0.05, 0.25]},
+            {"id": "implemented_substitute", "name": "Net value of actually delivered and timely substitutes", "net_value_per_unit_m": [-0.15, 0, 0.3]}
+          ]
+        },
+        {
+          "id": "direct_safety_healing_legal",
+          "name": "Direct safety, healing, security, and legal-support grants",
+          "use_type": "heterogeneous direct/regranted support",
+          "spend_basis": "Borealis reports some rapid-response, healing, and security funding, but this is a minority of the causal portfolio.",
+          "causal_basis": "No generic community-safety premium; unit is a funded program-equivalent with a wide sign-crossing value.",
+          "source_urls": ["https://borealisphilanthropy.org/about-us/2024-annual-report/"],
+          "marginal_share_weight": [0.04, 0.1, 0.22],
+          "funding_additionality": [0.05, 0.25, 0.6],
+          "units_per_relevant_m": [0, 2, 10],
+          "net_value_components": [{"id": "delivered_program_value", "name": "Net delivered-program value", "net_value_per_unit_m": [-0.3, 0, 0.7]}]
+        },
+        {
+          "id": "intermediary_capacity_admin",
+          "name": "Intermediary overhead, reserves, and untraced capacity spending",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Borealis-wide grants were about 66% of expense; a dedicated fund likely regrants more, but project fees are undisclosed.",
+          "causal_basis": "No final outcome can be assigned from public records; any traceable capacity effect belongs in the regranted policy or direct-support packages.",
+          "source_urls": ["https://www.causeiq.com/organizations/borealis-philanthropy%2C464598642/"],
+          "marginal_share_weight": [0.08, 0.2, 0.32],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Spark Justice Fund",
+      "slug": "spark_justice",
+      "gift_m": null,
+      "gift_year": 2021,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for regrant share and named grantee strategies; low for downstream case mix and policy attribution",
+      "marginal_uses": [
+        {
+          "id": "decarceration_jail_closure_regrants",
+          "name": "Regrants for decarceration, jail closure, bail abolition, and budget organizing",
+          "use_type": "coupled regranted advocacy package",
+          "spend_basis": "Recent award lists are overwhelmingly flexible support for organizing and policy change, not replacement-safety service delivery.",
+          "causal_basis": "Per release/custody-year values combine liberty and support with the offense/risk-dependent victimization tail.",
+          "source_urls": ["https://borealisphilanthropy.org/news-and-views/spark-justice-fund-announces-1-1m-in-awards-to-9-grassroots-organizations-working-towards-transformative-community-led-visions-of-justice/", "https://borealisphilanthropy.org/funding/previous-funds/spark-justice-fund/", "https://borealisphilanthropy.org/news-and-views/spark-justice-fund-grants-2025/"],
+          "marginal_share_weight": [0.6, 0.75, 0.87],
+          "funding_additionality": [0.01, 0.07, 0.28],
+          "units_per_relevant_m": [0, 120, 1400],
+          "net_value_components": [
+            {"id": "liberty_plea_family", "name": "Liberty, plea, employment, and family benefit", "net_value_per_unit_m": [0.003, 0.015, 0.06]},
+            {"id": "public_safety", "name": "Offense/risk-dependent offending and victimization", "net_value_per_unit_m": [-0.15, -0.01, 0.01]},
+            {"id": "actual_support", "name": "Reentry or support actually delivered with release", "net_value_per_unit_m": [0, 0.002, 0.02]}
+          ]
+        },
+        {
+          "id": "direct_bail_mutual_aid",
+          "name": "Direct bail, mutual aid, or service-defined grants",
+          "use_type": "direct/regranted support",
+          "spend_basis": "Only a minority of recent named grantees are clearly bail funds or direct-service providers.",
+          "causal_basis": "Direct release is modeled separately only for the small service-defined share.",
+          "source_urls": ["https://borealisphilanthropy.org/news-and-views/spark-justice-fund-announces-1-1m-in-awards-to-9-grassroots-organizations-working-towards-transformative-community-led-visions-of-justice/"],
+          "marginal_share_weight": [0.02, 0.08, 0.18],
+          "funding_additionality": [0.2, 0.55, 0.9],
+          "units_per_relevant_m": [80, 300, 800],
+          "net_value_components": [
+            {"id": "liberty_plea_employment", "name": "Liberty, plea, employment, and family benefit", "net_value_per_unit_m": [0.003, 0.012, 0.04]},
+            {"id": "crime_appearance", "name": "Appearance, offending, and victimization effect", "net_value_per_unit_m": [-0.06, 0, 0.01]}
+          ]
+        },
+        {
+          "id": "intermediary_admin_capacity",
+          "name": "Borealis overhead, reserves, and untraced capacity spending",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Borealis does not publish Spark-specific operating percentages; the fund sunset in 2025.",
+          "causal_basis": "No final outcome can be assigned from public records; any traceable capacity effect belongs in the regranted policy or direct-support packages.",
+          "source_urls": ["https://borealisphilanthropy.org/resource/the-true-cost-of-supporting-social-justice-collaborativefunds/"],
+          "marginal_share_weight": [0.08, 0.17, 0.28],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Center for Policing Equity",
+      "slug": "center_policing_equity",
+      "gift_m": 25.0,
+      "gift_year": 2020,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for organizational uses; very low for final outcomes",
+      "marginal_uses": [
+        {
+          "id": "department_data_accountability",
+          "name": "Department data, supervision, accountability, and technical assistance",
+          "use_type": "department-engagement package",
+          "spend_basis": "CPE reported 28% Justice Partnerships and 23% Science & Technology in 2024; it does not directly regrant or deliver community services.",
+          "causal_basis": "One department-year engagement includes reduced harmful enforcement and possible compliance burden, gaming, or withdrawal together.",
+          "source_urls": ["https://policingequity.org/wp-content/uploads/2025/07/2024-Annual-Report.pdf", "https://policingequity.org/advancing-transparency-and-equity-in-watertown-a-new-justice-navigator-assessment/"],
+          "marginal_share_weight": [0.3, 0.42, 0.55],
+          "funding_additionality": [0.03, 0.15, 0.4],
+          "units_per_relevant_m": [0.1, 0.5, 2],
+          "net_value_components": [
+            {"id": "enforcement_accountability", "name": "Reduced harmful enforcement, force, and disparity", "net_value_per_unit_m": [0, 0.3, 3]},
+            {"id": "implementation_underenforcement", "name": "Implementation cost, gaming, and loss of effective activity", "net_value_per_unit_m": [-4, -0.3, 0]}
+          ]
+        },
+        {
+          "id": "public_safety_redesign",
+          "name": "Policy/community engagement and public-safety redesign",
+          "use_type": "coupled redesign package",
+          "spend_basis": "CPE reported 28% Policy & Community Engagement and explicitly targets alternative response and low-level traffic while retaining a serious-violence role.",
+          "causal_basis": "Replacement benefits and any lost response capacity share one jurisdiction-year implementation draw.",
+          "source_urls": ["https://policingequity.org/wp-content/uploads/2025/07/2024-Annual-Report.pdf"],
+          "marginal_share_weight": [0.2, 0.3, 0.4],
+          "funding_additionality": [0.02, 0.1, 0.3],
+          "units_per_relevant_m": [0, 0.3, 1.5],
+          "net_value_components": [
+            {"id": "alternative_response", "name": "Net value of implemented alternative response and better allocation", "net_value_per_unit_m": [-2, 0.2, 3]},
+            {"id": "capacity_response_loss", "name": "Lost effective response or deterrence", "net_value_per_unit_m": [-5, -0.4, 0]}
+          ]
+        },
+        {
+          "id": "research_tools",
+          "name": "Research, public tools, and field communication",
+          "use_type": "intermediate knowledge product",
+          "spend_basis": "Science/technology outputs may inform departments but are not final outcomes.",
+          "causal_basis": "Centered near zero absent measured adoption and outcome effects.",
+          "source_urls": ["https://policingequity.org/what-we-do/"],
+          "marginal_share_weight": [0.08, 0.13, 0.22],
+          "funding_additionality": [0.03, 0.15, 0.4],
+          "units_per_relevant_m": [0, 1, 5],
+          "net_value_components": [{"id": "knowledge_value", "name": "Downstream net value of adopted knowledge products", "net_value_per_unit_m": [-0.2, 0, 0.3]}]
+        },
+        {
+          "id": "runway_operations_fundraising",
+          "name": "Operations, fundraising, and extension of accumulated runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 revenue was far below expense after substantial accumulated net assets; reported uses included 15% operations and 6% fundraising.",
+          "causal_basis": "No independent outcome credit.",
+          "source_urls": ["https://policingequity.org/wp-content/uploads/2025/07/2024-Annual-Report.pdf", "https://policingequity.org/wp-content/uploads/2025/02/2023-CENTER-FOR-POLICING-EQUITY-FORM-990-PDC.pdf"],
+          "marginal_share_weight": [0.12, 0.2, 0.35],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Communities for Just Schools Fund",
+      "slug": "cjsf",
+      "gift_m": 10.0,
+      "gift_year": 2022,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for regrant share; low for grantee agenda mix because the fiscally sponsored project has no separable Form 990",
+      "marginal_uses": [
+        {
+          "id": "school_safety_discipline_bundle",
+          "name": "Police-free schools, discipline reform, and advocated replacements",
+          "use_type": "single coupled regranted policy package",
+          "spend_basis": "CJSF made $3.3m in 2025 grants to organizing groups; grantees advocate for, rather than generally operate, mental-health/restorative replacements.",
+          "causal_basis": "Police removal, avoided exclusion, and replacement implementation share the same school-year policy-success draw.",
+          "source_urls": ["https://www.cjsfund.org/wp-content/uploads/2026/01/CJSF_AnnualReport_final-digital.pdf", "https://www.cjsfund.org/wp-content/uploads/2025/08/SI.Report_CFJS.06.04.24-FINAL.pdf", "https://www.campbellcollaboration.org/review/policing-schools-strategies-primary-and-secondary-schools/", "https://www.rand.org/pubs/research_reports/RR2840.html"],
+          "marginal_share_weight": [0.3, 0.42, 0.58],
+          "funding_additionality": [0.01, 0.07, 0.25],
+          "units_per_relevant_m": [0, 10, 100],
+          "net_value_components": [
+            {"id": "exclusion_arrest_avoided", "name": "Avoided arrest, exclusion, and harmful school contact", "net_value_per_unit_m": [0, 0.02, 0.12]},
+            {"id": "school_safety_loss", "name": "Lost response or deterrence in affected schools", "net_value_per_unit_m": [-0.3, -0.02, 0.02]},
+            {"id": "replacement_implementation", "name": "Net mental-health/restorative value actually funded and implemented", "net_value_per_unit_m": [-0.05, 0, 0.1]}
+          ]
+        },
+        {
+          "id": "public_school_funding_organizing",
+          "name": "Public-school funding, anti-closure, and anti-privatization organizing",
+          "use_type": "unresolved regranted advocacy",
+          "spend_basis": "A material grantee agenda, but the fund does not report attributable funding, implementation, or academic outcomes.",
+          "causal_basis": "Centered at zero until exact policies and opportunity costs are specified.",
+          "source_urls": ["https://www.cjsfund.org/about-us"],
+          "marginal_share_weight": [0.12, 0.22, 0.32],
+          "funding_additionality": [0.01, 0.06, 0.22],
+          "units_per_relevant_m": [0, 1, 8],
+          "net_value_components": [{"id": "implemented_policy_value", "name": "Net implemented-policy value", "net_value_per_unit_m": [-0.5, 0, 0.5]}]
+        },
+        {
+          "id": "other_education_advocacy",
+          "name": "Curriculum, gender, immigrant, youth-power, and broader education advocacy",
+          "use_type": "unresolved regranted advocacy",
+          "spend_basis": "Public portfolio descriptions are broad and do not support a generic positive effect.",
+          "causal_basis": "Centered at zero pending exact intervention and measured outcome.",
+          "source_urls": ["https://www.cjsfund.org/about-us"],
+          "marginal_share_weight": [0.1, 0.2, 0.3],
+          "funding_additionality": [0.01, 0.06, 0.22],
+          "units_per_relevant_m": [0, 1, 8],
+          "net_value_components": [{"id": "implemented_policy_value", "name": "Net implemented-policy value", "net_value_per_unit_m": [-0.5, 0, 0.5]}]
+        },
+        {
+          "id": "sponsor_field_admin",
+          "name": "Fiscal sponsorship, field-building, grant administration, and reserves",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Project-level audited overhead and reserves are unavailable; public reporting indicates partner capacity and central field-building beyond grants.",
+          "causal_basis": "No independent endpoint credit.",
+          "source_urls": ["https://www.cjsfund.org/our-impact"],
+          "marginal_share_weight": [0.08, 0.16, 0.26],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Fair and Just Prosecution",
+      "slug": "fair_and_just_prosecution",
+      "gift_m": 3.0,
+      "gift_year": 2023,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "very low; fiscally sponsored project with no separate budget, Form 990, reserve balance, or regrant schedule",
+      "marginal_uses": [
+        {
+          "id": "broad_discretion_policy",
+          "name": "Broad charging, sentencing, bail, and prosecutorial-discretion influence",
+          "use_type": "network policy-adoption package",
+          "spend_basis": "FJP buys staff, legal-policy work, prosecutor advice, convening, and defense of reform prosecutors—not direct services.",
+          "causal_basis": "Staff activity leads to adoption probability, exact case mix, defendant benefit, and victimization risk; network capacity is not separately credited.",
+          "source_urls": ["https://fairandjustprosecution.org/about-fjp/frequently-asked-questions/", "https://fairandjustprosecution.org/wp-content/uploads/2018/12/FJP_21Principles_Interactive-w-destinations.pdf"],
+          "marginal_share_weight": [0.3, 0.45, 0.58],
+          "funding_additionality": [0.005, 0.03, 0.14],
+          "units_per_relevant_m": [0, 300, 3000],
+          "net_value_components": [
+            {"id": "defendant_liberty", "name": "Defendant liberty, employment, family, and reduced collateral harm", "net_value_per_unit_m": [0.001, 0.01, 0.04]},
+            {"id": "crime_victimization", "name": "Deterrence/incapacitation loss and victimization", "net_value_per_unit_m": [-0.1, -0.015, 0]}
+          ]
+        },
+        {
+          "id": "misdemeanor_diversion",
+          "name": "Low-level nonviolent diversion and nonprosecution influence",
+          "use_type": "network policy-adoption package",
+          "spend_basis": "A narrower portion of FJP's policy portfolio with more favorable causal evidence.",
+          "causal_basis": "One affected marginal low-level case; benefits and any public-safety effect are coupled.",
+          "source_urls": ["https://www.nber.org/papers/w28600"],
+          "marginal_share_weight": [0.1, 0.2, 0.32],
+          "funding_additionality": [0.005, 0.035, 0.15],
+          "units_per_relevant_m": [0, 300, 2000],
+          "net_value_components": [
+            {"id": "defendant_recidivism", "name": "Reduced contact, collateral harm, and future complaints", "net_value_per_unit_m": [0.001, 0.005, 0.015]},
+            {"id": "public_safety", "name": "Residual deterrence or victimization effect", "net_value_per_unit_m": [-0.005, 0, 0.002]}
+          ]
+        },
+        {
+          "id": "integrity_accountability",
+          "name": "Conviction integrity, discovery, and police-accountability influence",
+          "use_type": "network policy-adoption package",
+          "spend_basis": "These safeguards are a distinct, plausibly favorable part of the published principles.",
+          "causal_basis": "Only implemented incremental corrected case/policy equivalents are counted.",
+          "source_urls": ["https://fairandjustprosecution.org/wp-content/uploads/2018/12/FJP_21Principles_Interactive-w-destinations.pdf"],
+          "marginal_share_weight": [0.08, 0.15, 0.25],
+          "funding_additionality": [0.01, 0.06, 0.22],
+          "units_per_relevant_m": [0, 3, 30],
+          "net_value_components": [{"id": "integrity_value", "name": "Net value of corrected error or adopted safeguard", "net_value_per_unit_m": [0, 0.1, 0.5]}]
+        },
+        {
+          "id": "sponsor_convening_admin",
+          "name": "Tides fees, delayed expenditure, and unallocated project expense",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Project-level allocation is unavailable; direct services/regrants appear negligible.",
+          "causal_basis": "No final outcome can be assigned from public records; traceable convening and communications effects belong in the three policy packages.",
+          "source_urls": ["https://www.tides.org/what-we-do/fiscal-sponsorship/"],
+          "marginal_share_weight": [0.1, 0.2, 0.32],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "National Housing Law Project",
+      "slug": "nhlp",
+      "gift_m": 3.0,
+      "gift_year": 2023,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for accounting uses; low for initiative-specific marginal staff time and advocacy attribution",
+      "marginal_uses": [
+        {
+          "id": "tenant_legal_rights",
+          "name": "Tenant legal, eviction, habitability, and rights-enforcement work",
+          "use_type": "legal/policy/technical-assistance package",
+          "spend_basis": "Latest filing is staff-heavy; NHLP provides legal/policy expertise and network support rather than mainly paying individual counsel.",
+          "causal_basis": "Only implemented incremental household/case equivalents count; stability benefits are net of delay/compliance costs.",
+          "source_urls": ["https://www.nhlp.org/wp-content/uploads/2024-Form-990.pdf", "https://www.nhlp.org/wp-content/uploads/NHLP-Year-in-Review-2024.pdf", "https://www.nhlp.org/press-release/tenants-celebrate-court-approval-of-settlement-with-usda-and-landlord-maintaining-protections-and-saving-deeply-affordable-long-term-housing/"],
+          "marginal_share_weight": [0.22, 0.33, 0.45],
+          "funding_additionality": [0.02, 0.12, 0.4],
+          "units_per_relevant_m": [10, 100, 500],
+          "net_value_components": [
+            {"id": "housing_stability", "name": "Housing stability, health, earnings, and procedural benefit", "net_value_per_unit_m": [0, 0.02, 0.08]},
+            {"id": "delay_compliance", "name": "Delay of justified possession and compliance resource cost", "net_value_per_unit_m": [-0.01, -0.001, 0]}
+          ]
+        },
+        {
+          "id": "preservation_voucher_fair_housing",
+          "name": "Preservation, vouchers, rural housing, fair housing, and homeowner protection",
+          "use_type": "legal/policy/technical-assistance package",
+          "spend_basis": "A large observed portfolio share, including federal/state program work and a new but still minority grant program.",
+          "causal_basis": "Counts implemented incremental household/program improvements net of public resources and displacement.",
+          "source_urls": ["https://www.nhlp.org/wp-content/uploads/NHLP-Year-in-Review-2024.pdf"],
+          "marginal_share_weight": [0.25, 0.38, 0.5],
+          "funding_additionality": [0.01, 0.08, 0.3],
+          "units_per_relevant_m": [0, 50, 500],
+          "net_value_components": [
+            {"id": "housing_program_value", "name": "Net access, preservation, or protection benefit", "net_value_per_unit_m": [0, 0.006, 0.03]},
+            {"id": "public_opportunity_cost", "name": "Public/subsidy opportunity cost not already netted", "net_value_per_unit_m": [-0.01, -0.001, 0]}
+          ]
+        },
+        {
+          "id": "rent_regulation",
+          "name": "Strict rent-regulation and related tenant-policy advocacy",
+          "use_type": "coupled housing-policy package",
+          "spend_basis": "Rent regulation is real but a minority of NHLP's observed broader legal and preservation portfolio.",
+          "causal_basis": "Incumbent stability and supply/outsider effects share one affected-tenant-year scale.",
+          "source_urls": ["https://www.nhlp.org/initiatives/the-national-tenants-bill-of-rights/", "https://www.aeaweb.org/articles?id=10.1257/aer.20181289"],
+          "marginal_share_weight": [0.06, 0.12, 0.22],
+          "funding_additionality": [0.003, 0.02, 0.1],
+          "units_per_relevant_m": [0, 800, 10000],
+          "net_value_components": [
+            {"id": "incumbent_stability", "name": "Incumbent stability and displacement-insurance value", "net_value_per_unit_m": [0.001, 0.004, 0.015]},
+            {"id": "supply_misallocation", "name": "Supply, conversion, maintenance, mobility, and outsider cost", "net_value_per_unit_m": [-0.03, -0.01, -0.001]},
+            {"id": "administration", "name": "Administrative and compliance cost", "net_value_per_unit_m": [-0.005, -0.001, 0]}
+          ]
+        },
+        {
+          "id": "network_admin_retention",
+          "name": "Housing Justice Network, publications, administration, and retained funds",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "Conferences/publications and overhead are material; unrestricted assets declined despite growth in restricted assets.",
+          "causal_basis": "No separate network-capacity benefit beyond the policies above.",
+          "source_urls": ["https://www.nhlp.org/wp-content/uploads/2024-Form-990.pdf"],
+          "marginal_share_weight": [0.1, 0.17, 0.25],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Initiate Justice",
+      "slug": "initiate_justice",
+      "gift_m": 2.0,
+      "gift_year": 2024,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate to high for accounting and near-term reserve use; low for bill-specific marginal staff time and policy attribution",
+      "marginal_uses": [
+        {
+          "id": "rights_procedure_advocacy",
+          "name": "Rights, conditions, language, restitution, and procedural advocacy",
+          "use_type": "coupled policy/organizing package",
+          "spend_basis": "Observed 2024 work and spending is staff-led policy/organizing, not direct cash assistance.",
+          "causal_basis": "Only implemented incremental affected-person equivalents count; organizing outputs are not endpoints.",
+          "source_urls": ["https://initiatejustice.org/wp-content/uploads/2026/01/Initiate-Justice-2024-Audited-Financial-Statements.pdf", "https://initiatejustice.org/policy-advocacy/"],
+          "marginal_share_weight": [0.15, 0.25, 0.38],
+          "funding_additionality": [0.01, 0.07, 0.25],
+          "units_per_relevant_m": [20, 200, 1200],
+          "net_value_components": [{"id": "rights_value", "name": "Net rights, health, earnings, and procedural value", "net_value_per_unit_m": [-0.005, 0.002, 0.02]}]
+        },
+        {
+          "id": "resentencing_decarceration",
+          "name": "Resentencing, sentence reduction, and broader decarceration advocacy",
+          "use_type": "coupled policy package",
+          "spend_basis": "A substantive agenda component; public 2024 wins were more procedural, while later work targets older long-incarcerated people.",
+          "causal_basis": "Custody-year benefits and crime risk are coupled; the harm distribution is narrower for age-targeted relief but remains material.",
+          "source_urls": ["https://initiatejustice.org/policy-advocacy/", "https://initiatejustice.org/policy-advocacy/ab-247/"],
+          "marginal_share_weight": [0.1, 0.2, 0.32],
+          "funding_additionality": [0.005, 0.03, 0.15],
+          "units_per_relevant_m": [0, 50, 500],
+          "net_value_components": [
+            {"id": "liberty_family", "name": "Liberty, health, family, and earnings value", "net_value_per_unit_m": [0.02, 0.06, 0.15]},
+            {"id": "public_safety", "name": "Lost incapacitation and deterrence", "net_value_per_unit_m": [-0.4, -0.04, 0]},
+            {"id": "resource_savings", "name": "Real prison-resource savings", "net_value_per_unit_m": [0, 0.04, 0.12]}
+          ]
+        },
+        {
+          "id": "leadership_inside_organizing",
+          "name": "Leadership training, member communication, and inside/outside organizing",
+          "use_type": "intermediate advocacy capacity",
+          "spend_basis": "A real program output, but not a final welfare outcome; cash stipends and grants were about 1.3% of 2024 expense.",
+          "causal_basis": "Centered near zero to avoid crediting advocacy capacity twice.",
+          "source_urls": ["https://initiatejustice.org/wp-content/uploads/2026/01/Initiate-Justice-2024-Audited-Financial-Statements.pdf"],
+          "marginal_share_weight": [0.04, 0.08, 0.15],
+          "funding_additionality": [0.1, 0.35, 0.7],
+          "units_per_relevant_m": [20, 100, 350],
+          "net_value_components": [{"id": "direct_participant_value", "name": "Direct participant skill, connection, and agency value excluding policy effects", "net_value_per_unit_m": [-0.001, 0, 0.004]}]
+        },
+        {
+          "id": "reserve_admin_affiliate",
+          "name": "Reserve growth, administration, and possible affiliated advocacy fungibility",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 had a $1.51m surplus, about $3.0m cash/CDs, and $2.74m unrestricted net assets; one funder supplied about 66% of revenue.",
+          "causal_basis": "Near-term retained funds have no independent effect; eventual policy uses are represented above.",
+          "source_urls": ["https://initiatejustice.org/wp-content/uploads/2026/01/Initiate-Justice-2024-Audited-Financial-Statements.pdf"],
+          "marginal_share_weight": [0.3, 0.47, 0.65],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    },
+    {
+      "org": "Campaign for Southern Equality",
+      "slug": "campaign_southern_equality",
+      "gift_m": 1.0,
+      "gift_year": 2022,
+      "gift_source_url": "https://yieldgiving.com/gifts/",
+      "allocation_confidence": "moderate for financial uses; very low for TYEP treatment conversion, treatment mix, and health outcomes",
+      "marginal_uses": [
+        {
+          "id": "tyep_medical_access",
+          "name": "TYEP travel cash plus navigation that changes treatment access or continuity",
+          "use_type": "direct access-enabling package",
+          "spend_basis": "TYEP's concrete product is renewable $500 travel support and provider navigation; cash and navigation are combined to prevent double counting.",
+          "causal_basis": "One unit is an additional completed treatment course/continuation caused by support, after visit completion and counterfactual-access discounts.",
+          "source_urls": ["https://southernequality.org/tyep/", "https://southernequality.org/tyep-inthenews/", "https://adc.bmj.com/content/109/Suppl_2/s48", "https://adc.bmj.com/content/110/6/429"],
+          "marginal_share_weight": [0.3, 0.45, 0.6],
+          "funding_additionality": [0.08, 0.3, 0.65],
+          "units_per_relevant_m": [150, 600, 1400],
+          "net_value_components": [
+            {"id": "desired_treatment_benefit", "name": "Desired physical and psychological treatment benefit", "net_value_per_unit_m": [0, 0.02, 0.12]},
+            {"id": "treatment_harm_error", "name": "Fertility, sexual, bone, regret, diagnostic-error, and other treatment harm", "net_value_per_unit_m": [-0.15, -0.02, 0]},
+            {"id": "nonmedical_logistics", "name": "Nonmedical travel, information, and family logistics benefit inseparable from the visit", "net_value_per_unit_m": [0, 0.001, 0.005]}
+          ]
+        },
+        {
+          "id": "legal_civil_rights",
+          "name": "Legal, policy, civil-rights, safety, and community regrant work",
+          "use_type": "mixed legal/advocacy package",
+          "spend_basis": "The 2024 filing identifies substantial Legal Equality Project and lobbying expense; this is not generic direct aid.",
+          "causal_basis": "Centered modestly positive with a negative tail; exact cases and policy effects remain unidentified.",
+          "source_urls": ["https://southernequality.org/wp-content/uploads/2025/10/CSE-2024-Final-Form-990-for-Public-Inspection.pdf"],
+          "marginal_share_weight": [0.18, 0.28, 0.4],
+          "funding_additionality": [0.02, 0.12, 0.4],
+          "units_per_relevant_m": [20, 150, 700],
+          "net_value_components": [
+            {"id": "rights_safety", "name": "Rights, safety, access, and legal benefit", "net_value_per_unit_m": [0, 0.002, 0.02]},
+            {"id": "policy_case_harm", "name": "Adverse policy, litigation, or implementation effect", "net_value_per_unit_m": [-0.01, 0, 0.003]}
+          ]
+        },
+        {
+          "id": "other_nonmedical_programs",
+          "name": "Other nonmedical school, research, organizing, and community programs",
+          "use_type": "unresolved program portfolio",
+          "spend_basis": "A minority reported activity without a common final outcome.",
+          "causal_basis": "Centered at zero rather than receiving a generic wellbeing premium.",
+          "source_urls": ["https://southernequality.org/about/financials/"],
+          "marginal_share_weight": [0.05, 0.12, 0.2],
+          "funding_additionality": [0.03, 0.15, 0.4],
+          "units_per_relevant_m": [0, 1, 6],
+          "net_value_components": [{"id": "unresolved_value", "name": "Unresolved implemented-program value", "net_value_per_unit_m": [-0.3, 0, 0.3]}]
+        },
+        {
+          "id": "admin_fundraising_retention",
+          "name": "Administration, fundraising, and retained unrestricted runway",
+          "use_type": "non-attributed organizational capacity",
+          "spend_basis": "2024 functional expense was about 21% management/fundraising and unrestricted assets were about $2.86m, roughly 14 months of expense.",
+          "causal_basis": "No independent endpoint credit.",
+          "source_urls": ["https://southernequality.org/wp-content/uploads/2025/10/CSE-2024-Final-Form-990-for-Public-Inspection.pdf"],
+          "marginal_share_weight": [0.1, 0.15, 0.25],
+          "funding_additionality": [1, 1, 1],
+          "units_per_relevant_m": [1, 1, 1],
+          "net_value_components": [{"id": "unattributed", "name": "Unattributed direct welfare effect", "net_value_per_unit_m": [0, 0, 0]}]
+        }
+      ]
+    }
+  ]
+}

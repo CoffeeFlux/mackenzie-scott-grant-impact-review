@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the repository and the dated revision you consulted."
+title: "MacKenzie Scott Grant Impact Review"
+type: report
+authors:
+  - name: "Independent Grant Impact Review contributors"
+date-released: 2026-07-14
+license: CC-BY-4.0
+abstract: >-
+  An independent, AI-assisted review of the potential benefits and harms of
+  twelve selected MacKenzie Scott grantees, with explicit marginal-dollar
+  models, assumptions, and sensitivity analyses.
+keywords:
+  - philanthropy
+  - impact evaluation
+  - charitable giving
+  - advocacy
+  - cost-effectiveness analysis
